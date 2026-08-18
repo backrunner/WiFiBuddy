@@ -45,6 +45,8 @@ struct DefaultSelectionPolicyTests {
             beaconInterval: 100,
             isIBSS: false,
             informationElementSummary: nil,
+            channelUtilizationPercent: nil,
+            associatedStationCount: nil,
             firstSeenAt: Date(),
             lastSeenAt: Date(),
             seenCount: 1

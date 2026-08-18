@@ -57,15 +57,11 @@ struct SettingsView: View {
             tint: .indigo
         ) {
             SettingsRow(title: "Theme") {
-                Picker("", selection: $settings.appearanceMode) {
-                    ForEach(AppAppearanceMode.allCases) { mode in
-                        Text(mode.title).tag(mode)
-                    }
-                }
-                .labelsHidden()
-                .pickerStyle(.segmented)
-                .controlSize(.small)
-                .frame(width: 260)
+                SegmentedSelector(
+                    options: AppAppearanceMode.allCases,
+                    selection: $settings.appearanceMode,
+                    titleKeyPath: \.title
+                )
             }
         }
     }
@@ -174,7 +170,17 @@ private struct AppLanguageOption: Identifiable {
             .init(code: "fr", title: "Français"),
             .init(code: "de", title: "Deutsch"),
             .init(code: "it", title: "Italiano"),
-            .init(code: "pt-BR", title: "Português (Brasil)")
+            .init(code: "pt-BR", title: "Português (Brasil)"),
+            .init(code: "ru", title: "Русский"),
+            .init(code: "uk", title: "Українська"),
+            .init(code: "nl", title: "Nederlands"),
+            .init(code: "pl", title: "Polski"),
+            .init(code: "tr", title: "Türkçe"),
+            .init(code: "vi", title: "Tiếng Việt"),
+            .init(code: "th", title: "ไทย"),
+            .init(code: "id", title: "Bahasa Indonesia"),
+            .init(code: "ms", title: "Bahasa Melayu"),
+            .init(code: "sv", title: "Svenska")
         ]
     }
 }

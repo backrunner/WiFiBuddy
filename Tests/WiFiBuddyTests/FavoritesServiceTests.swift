@@ -9,6 +9,7 @@ struct FavoritesServiceTests {
         let hiddenNetwork = makeObservation(id: "hidden", ssid: nil, bssid: nil)
         let currentConnection = CurrentConnection(
             interfaceName: "en0",
+            interfaceMACAddress: nil,
             ssid: nil,
             bssid: "AA:BB:CC:DD:EE:FF",
             countryCode: "CN",
@@ -31,6 +32,7 @@ struct FavoritesServiceTests {
         let network = makeObservation(id: "home", ssid: "Home Wi-Fi", bssid: "11:22:33:44:55:66")
         let currentConnection = CurrentConnection(
             interfaceName: "en0",
+            interfaceMACAddress: nil,
             ssid: "Home Wi-Fi",
             bssid: "11:22:33:44:55:66",
             countryCode: "CN",
@@ -63,6 +65,8 @@ struct FavoritesServiceTests {
             beaconInterval: 100,
             isIBSS: false,
             informationElementSummary: nil,
+            channelUtilizationPercent: nil,
+            associatedStationCount: nil,
             firstSeenAt: .now,
             lastSeenAt: .now,
             seenCount: 1

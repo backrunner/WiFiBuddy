@@ -366,22 +366,17 @@ struct BandBadge: View {
     let band: WiFiBand?
 
     var body: some View {
-        HStack(spacing: 6) {
-            Circle()
-                .fill(WiFiBuddyTokens.bandColor(band))
-                .frame(width: 6, height: 6)
-
-            Text(band?.title ?? String(localized: "Unknown"))
-                .font(.caption.weight(.semibold))
-        }
-        .padding(.horizontal, 10)
-        .padding(.vertical, 6)
-        .background(.thinMaterial, in: Capsule())
-        .overlay(
-            Capsule()
-                .stroke(Color.primary.opacity(0.08), lineWidth: 1)
-        )
-        .foregroundStyle(.primary)
+        // Plain capsule tip — no indicator dot, just the band label.
+        Text(band?.title ?? String(localized: "Unknown"))
+            .font(.caption.weight(.semibold))
+            .padding(.horizontal, 10)
+            .padding(.vertical, 6)
+            .background(.thinMaterial, in: Capsule())
+            .overlay(
+                Capsule()
+                    .stroke(Color.primary.opacity(0.08), lineWidth: 1)
+            )
+            .foregroundStyle(.primary)
     }
 }
 
@@ -624,5 +619,45 @@ struct ChipFlowLayout: Layout {
             x += size.width + horizontalSpacing
             rowHeight = max(rowHeight, size.height)
         }
+    }
+}
+
+/// Hand-rolled segmented selector. SwiftUI's segmented Picker is backed by
+/// NSSegmentedControl, whose intrinsic size glitches on selection changes:
+/// in the sidebar it squeezed the "Band" label out of its row, and in
+/// Settings the control drew narrower than its allocated frame, breaking
+/// trailing alignment. Plain views have neither problem.
+struct SegmentedSelector<Option: Identifiable & Hashable>: View {
+    let options: [Option]
+    @Binding var selection: Option
+    let titleKeyPath: KeyPath<Option, String>
+
+    var body: some View {
+        HStack(spacing: 2) {
+            ForEach(options) { option in
+                let isSelected = selection == option
+                Button {
+                    selection = option
+                } label: {
+                    Text(option[keyPath: titleKeyPath])
+                        .font(.caption.weight(.semibold))
+                        .lineLimit(1)
+                        .fixedSize()
+                        .foregroundStyle(isSelected ? Color.white : Color.primary)
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 5)
+                        .background(
+                            RoundedRectangle(cornerRadius: 7, style: .continuous)
+                                .fill(isSelected ? Color.accentColor : Color.clear)
+                        )
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .padding(2)
+        .background(
+            RoundedRectangle(cornerRadius: 9, style: .continuous)
+                .fill(Color.primary.opacity(0.06))
+        )
     }
 }

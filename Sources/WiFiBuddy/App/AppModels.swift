@@ -27,7 +27,9 @@ enum WiFiBandFilter: String, CaseIterable, Identifiable, Sendable {
         case .all:
             String(localized: "All Bands")
         case .band2GHz, .band5GHz, .band6GHz:
-            rawValue
+            // GHz is a unit, not localized — spell it out so the segments
+            // don't read as bare numbers.
+            "\(rawValue) GHz"
         }
     }
 }
@@ -107,7 +109,7 @@ final class AppSettingsModel {
         didSet { save() }
     }
 
-    var includeHiddenNetworks = false {
+    var includeHiddenNetworks = true {
         didSet { save() }
     }
 
@@ -131,7 +133,7 @@ final class AppSettingsModel {
 
     func load() {
         scanInterval = defaults.object(forKey: "settings.scanInterval") as? Double ?? 15
-        includeHiddenNetworks = defaults.object(forKey: "settings.includeHiddenNetworks") as? Bool ?? false
+        includeHiddenNetworks = defaults.object(forKey: "settings.includeHiddenNetworks") as? Bool ?? true
         appearanceMode = AppAppearanceMode(
             rawValue: defaults.string(forKey: "settings.appearanceMode") ?? ""
         ) ?? .system

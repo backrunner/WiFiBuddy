@@ -7,7 +7,18 @@ enum WiFiBand: String, CaseIterable, Codable, Hashable, Identifiable, Sendable {
 
     var id: String { rawValue }
 
-    var title: String { rawValue }
+    /// Display label with the unit spelled out ("2.4 GHz"). Distinct from
+    /// `rawValue`, which stays compact for persistence and identifiers.
+    var title: String {
+        switch self {
+        case .band2GHz:
+            "2.4 GHz"
+        case .band5GHz:
+            "5 GHz"
+        case .band6GHz:
+            "6 GHz"
+        }
+    }
 
     var shortTitle: String {
         switch self {
@@ -143,6 +154,58 @@ enum WiFiPHYMode: String, CaseIterable, Codable, Hashable, Sendable {
     case ax = "802.11ax"
 }
 
+enum WiFiSignalQuality: String, CaseIterable, Codable, Hashable, Sendable {
+    case excellent
+    case good
+    case fair
+    case weak
+
+    var label: String {
+        switch self {
+        case .excellent:
+            String(localized: "Excellent")
+        case .good:
+            String(localized: "Good")
+        case .fair:
+            String(localized: "Fair")
+        case .weak:
+            String(localized: "Weak")
+        }
+    }
+}
+
+struct RSSISample: Hashable, Sendable {
+    let timestamp: Date
+    let rssi: Int
+}
+
+/// In-memory per-network RSSI history fed by every successful scan pass.
+/// Nothing is persisted; the buffer exists to draw the detail pane's
+/// signal-history sparkline.
+struct SignalHistory: Hashable, Sendable {
+    static let maxSamplesPerNetwork = 120
+
+    private(set) var samplesByNetwork: [String: [RSSISample]] = [:]
+
+    mutating func record(_ observations: [NetworkObservation], at date: Date) {
+        let liveIDs = Set(observations.map(\.id))
+        samplesByNetwork = samplesByNetwork.filter { liveIDs.contains($0.key) }
+
+        for observation in observations {
+            var samples = samplesByNetwork[observation.id] ?? []
+            samples.append(RSSISample(timestamp: date, rssi: observation.rssi))
+            if samples.count > Self.maxSamplesPerNetwork {
+                samples.removeFirst(samples.count - Self.maxSamplesPerNetwork)
+            }
+            samplesByNetwork[observation.id] = samples
+        }
+    }
+
+    func samples(for networkID: String) -> [RSSISample] {
+        samplesByNetwork[networkID] ?? []
+    }
+}
+
 struct NetworkObservation: Identifiable, Hashable, Codable, Sendable {
     typealias ID = String
 
@@ -160,6 +223,10 @@ struct NetworkObservation: Identifiable, Hashable, Codable, Sendable {
     let beaconInterval: Int?
     let isIBSS: Bool
     let informationElementSummary: String?
+    /// Parsed from the QBSS Load information element when the AP advertises
+    /// it: 0–100 channel-busy percentage and the associated client count.
+    let channelUtilizationPercent: Int?
+    let associatedStationCount: Int?
     let firstSeenAt: Date
     let lastSeenAt: Date
     let seenCount: Int
@@ -179,6 +246,19 @@ struct NetworkObservation: Identifiable, Hashable, Codable, Sendable {
     var snr: Int? {
         guard let noise else { return nil }
         return rssi - noise
+    }
+
+    var signalQuality: WiFiSignalQuality {
+        switch rssi {
+        case -50...0:
+            .excellent
+        case -60 ..< -50:
+            .good
+        case -70 ..< -60:
+            .fair
+        default:
+            .weak
+        }
     }
 
     var primaryPHYLabel: String {
@@ -205,6 +285,7 @@ struct FavoriteNetwork: Identifiable, Hashable, Codable, Sendable {
 
 struct CurrentConnection: Hashable, Codable, Sendable {
     let interfaceName: String
+    let interfaceMACAddress: String?
     let ssid: String?
     let bssid: String?
     let countryCode: String?
@@ -234,6 +315,28 @@ struct WiFiInterfaceSummary: Hashable, Codable, Sendable {
 
     func supportedChannels(for band: WiFiBand) -> [Int] {
         supportedChannelsByBand[band] ?? []
+    }
+}
+
+/// Router / DHCP / DNS / IP addressing details for the interface that owns
+/// the current connection, read from the SystemConfiguration dynamic store.
+/// Every field is optional — whatever the system doesn't report simply
+/// isn't shown.
+struct NetworkServiceDetails: Hashable, Sendable {
+    var ipv4Address: String?
+    var subnetMask: String?
+    var routerAddress: String?
+    var dhcpServerAddress: String?
+    var dnsServers: [String] = []
+    var ipv6Addresses: [String] = []
+
+    var isEmpty: Bool {
+        ipv4Address == nil
+            && subnetMask == nil
+            && routerAddress == nil
+            && dhcpServerAddress == nil
+            && dnsServers.isEmpty
+            && ipv6Addresses.isEmpty
     }
 }
 

@@ -99,6 +99,10 @@ struct AppShellView: View {
                 systemImage: "wifi.slash"
             )
         case .failed(let message):
+            // With data still on screen, one failed pass shouldn't blow away
+            // the whole detail column — only an empty list warrants the
+            // full-area treatment.
+            guard wifiScanService.snapshot.observations.isEmpty else { return nil }
             return DetailEmptyState(
                 title: "Scan Failed",
                 verbatimMessage: message,

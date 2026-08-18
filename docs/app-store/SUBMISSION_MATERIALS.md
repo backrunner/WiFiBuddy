@@ -205,9 +205,9 @@ library, VPN behavior, encrypted messaging, certificate handling, or cloud sync.
 
 These require the Apple Developer account owner or website owner:
 
-- Support URL: `TODO`
-- Marketing URL: optional, `TODO`
-- Privacy Policy URL: `TODO`
+- Support URL: `https://github.com/backrunner/WiFiBuddy/issues`
+- Marketing URL: optional, `https://github.com/backrunner/WiFiBuddy`
+- Privacy Policy URL: `https://github.com/backrunner/WiFiBuddy/blob/main/PRIVACY_POLICY.md`
 - Copyright: `TODO`, for example `2026 <Legal Entity Name>`
 - App Review contact first name, last name, phone, and email: `TODO`
 

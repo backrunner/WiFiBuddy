@@ -120,31 +120,24 @@ struct AnalyzerChartView: View {
                         systemImage: "wifi.exclamationmark"
                     )
                 } else {
-                    VStack(alignment: .leading, spacing: 8) {
-                        ZStack(alignment: .topLeading) {
-                            Canvas { context, size in
-                                drawBackground(into: context, size: size, plot: plot)
-                                drawYAxis(into: context, size: size)
-                                drawXAxis(into: context, size: size, plot: plot)
-                                drawCurves(into: context, size: size, plot: plot)
-                            }
-                            .frame(width: plot.width, height: plotHeight)
-                            .background(
-                                RoundedRectangle(cornerRadius: 20, style: .continuous)
-                                    .fill(Color.primary.opacity(0.03))
-                                    .overlay(
-                                        RoundedRectangle(cornerRadius: 20, style: .continuous)
-                                            .stroke(Color.primary.opacity(0.06), lineWidth: 1)
-                                    )
-                            )
-
-                            hoverOverlay(plot: plot, height: plotHeight)
+                    ZStack(alignment: .topLeading) {
+                        Canvas { context, size in
+                            drawBackground(into: context, size: size, plot: plot)
+                            drawYAxis(into: context, size: size)
+                            drawXAxis(into: context, size: size, plot: plot)
+                            drawCurves(into: context, size: size, plot: plot)
                         }
+                        .frame(width: plot.width, height: plotHeight)
+                        .background(
+                            RoundedRectangle(cornerRadius: 20, style: .continuous)
+                                .fill(Color.primary.opacity(0.03))
+                                .overlay(
+                                    RoundedRectangle(cornerRadius: 20, style: .continuous)
+                                        .stroke(Color.primary.opacity(0.06), lineWidth: 1)
+                                )
+                        )
 
-                        Text(chartFootnote)
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                            .lineLimit(2)
+                        hoverOverlay(plot: plot, height: plotHeight)
                     }
                 }
             }
@@ -152,13 +145,6 @@ struct AnalyzerChartView: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         .frame(minHeight: 0)
-    }
-
-    private var chartFootnote: String {
-        if favoriteCount > 0 {
-            return String(localized: "Starred networks use a gold outline, while the selected curve carries the strongest emphasis.")
-        }
-        return String(localized: "Hover to preview a network, or click a curve to inspect it.")
     }
 
     private func hoverOverlay(plot: AnalyzerPlotDescriptor, height: CGFloat) -> some View {

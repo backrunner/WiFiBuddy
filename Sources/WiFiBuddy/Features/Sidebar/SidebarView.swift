@@ -7,6 +7,7 @@ struct SidebarView: View {
     @Environment(WiFiPermissionService.self) private var permissionService
     @Environment(FavoritesService.self) private var favoritesService
     @State private var isAwaitingPermissionRefresh = false
+    @State private var isSortMenuHovered = false
 
     var body: some View {
         @Bindable var navigation = navigation
@@ -63,7 +64,6 @@ struct SidebarView: View {
             section.title
                             .font(.caption.weight(.semibold))
                             .foregroundStyle(.secondary)
-                            .textCase(.uppercase)
                             .padding(.horizontal, 2)
 
                         VStack(spacing: 6) {
@@ -102,14 +102,23 @@ struct SidebarView: View {
                     }
                 }
             }
-            .padding(.trailing, 8) // reserve a lane for the scroll bar
+            // Symmetric insets: the overlay scroll bar floats inside the
+            // trailing margin instead of the rows reserving a lane for it,
+            // so items stay equally distant from both panel edges whether
+            // or not the bar is visible.
+            .padding(.horizontal, WiFiBuddyTokens.Spacing.regular)
+            .padding(.vertical, WiFiBuddyTokens.Spacing.regular)
             .frame(maxWidth: .infinity, alignment: .leading)
         }
         .scrollIndicators(.automatic)
-        .wifiBuddyScrollFade()
+        // The panel carries no inner padding, so the scroll view (and its
+        // edge fade) spans the whole container — the fade dissolves into
+        // the panel edge instead of stopping short of it.
+        .wifiBuddyScrollFade(cornerRadius: WiFiBuddyTokens.CornerRadius.panel)
+        .clipShape(RoundedRectangle(cornerRadius: WiFiBuddyTokens.CornerRadius.panel, style: .continuous))
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .frame(minHeight: 0)
-        .wifiBuddyPanel(padding: 14)
+        .wifiBuddyPanel(padding: 0)
         .overlay {
             // While the list itself has nothing yet, show a quiet macOS-style
             // spinner so the panel doesn't read as a blank rectangle.
@@ -351,27 +360,36 @@ struct SidebarView: View {
                 .labelStyle(.iconOnly)
                 .font(.caption.weight(.semibold))
                 .frame(width: 26, height: 26)
+                .background(
+                    RoundedRectangle(cornerRadius: 7, style: .continuous)
+                        .fill(Color.primary.opacity(isSortMenuHovered ? 0.10 : 0.0001))
+                )
                 .contentShape(Rectangle())
         }
         .menuStyle(.borderlessButton)
         .menuIndicator(.hidden)
         .fixedSize()
+        .onHover { isSortMenuHovered = $0 }
+        .animation(.easeOut(duration: 0.12), value: isSortMenuHovered)
         .help("Change list sorting")
     }
 
     private var headerPanel: some View {
         VStack(alignment: .leading, spacing: WiFiBuddyTokens.Spacing.roomy) {
-            // Title + sort control
+            // Title + interface/region chips + sort control. The chips ride
+            // in the same tight cluster as the sort menu so they read as
+            // header metadata, not headline metrics.
             HStack(alignment: .firstTextBaseline, spacing: WiFiBuddyTokens.Spacing.regular) {
                 titleBlock
                 Spacer(minLength: 0)
-                sortMenu
+                HStack(spacing: 8) {
+                    interfaceChips
+                    sortMenu
+                }
             }
 
-            // Band selector — sized to content so it sits left-aligned
-            // instead of being stretched across the panel.
+            // Band selector
             bandFilterPicker
-                .fixedSize()
 
             // Headline metrics — visually balanced with a trailing interface
             // summary chip cluster on wider sidebars, wrapping underneath
@@ -381,38 +399,66 @@ struct SidebarView: View {
         .wifiBuddyPanel()
     }
 
-    private var overviewSection: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 18) {
-                SidebarOverviewValue(
-                    title: "Visible",
-                    value: "\(filteredObservations.count)",
-                    tint: .blue
-                )
-                VerticalMetricDivider(height: 22)
-                SidebarOverviewValue(
-                    title: "Named",
-                    value: "\(namedNetworkCount)",
-                    tint: namedNetworkCount == 0 ? .orange : .green
-                )
-                VerticalMetricDivider(height: 22)
-                SidebarOverviewValue(
-                    title: "Starred",
-                    value: "\(favoriteCount)",
-                    tint: .yellow
-                )
-                Spacer(minLength: 0)
-            }
-
+    private var interfaceChips: some View {
+        HStack(spacing: 6) {
             if let interfaceSummary = wifiScanService.snapshot.interfaceSummary {
-                HStack(spacing: 6) {
-                    Spacer(minLength: 0)
+                if wifiScanService.availableInterfaceNames.count > 1 {
+                    interfaceMenu(currentName: interfaceSummary.interfaceName)
+                } else {
                     RowChip(text: interfaceSummary.interfaceName)
-                    if let code = interfaceSummary.countryCode {
-                        RowChip(text: String.localizedStringWithFormat(String(localized: "Region %@"), code), tint: .teal)
+                }
+                if let code = interfaceSummary.countryCode {
+                    RowChip(text: code, tint: .teal)
+                }
+            }
+        }
+    }
+
+    /// Multiple Wi-Fi interfaces (e.g. a USB adapter next to the built-in
+    /// card) turn the interface chip into a picker that pins scanning to
+    /// the chosen interface.
+    private func interfaceMenu(currentName: String) -> some View {
+        Menu {
+            ForEach(wifiScanService.availableInterfaceNames, id: \.self) { name in
+                Button {
+                    wifiScanService.selectedInterfaceName = name
+                } label: {
+                    if name == currentName {
+                        Label(name, systemImage: "checkmark")
+                    } else {
+                        Text(name)
                     }
                 }
             }
+        } label: {
+            RowChip(text: currentName)
+        }
+        .menuStyle(.borderlessButton)
+        .menuIndicator(.hidden)
+        .fixedSize()
+        .help("Choose which Wi-Fi interface to scan")
+    }
+
+    private var overviewSection: some View {
+        HStack(spacing: 18) {
+            SidebarOverviewValue(
+                title: "Discoverable",
+                value: "\(filteredObservations.count)",
+                tint: .blue
+            )
+            VerticalMetricDivider(height: 22)
+            SidebarOverviewValue(
+                title: "Public",
+                value: "\(namedNetworkCount)",
+                tint: namedNetworkCount == 0 ? .orange : .green
+            )
+            VerticalMetricDivider(height: 22)
+            SidebarOverviewValue(
+                title: "Starred",
+                value: "\(favoriteCount)",
+                tint: .yellow
+            )
+            Spacer(minLength: 0)
         }
     }
 
@@ -423,7 +469,9 @@ struct SidebarView: View {
             Text(headerSubtitle)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
+                // One line only — truncation beats a wrapped second line
+                // that shoves the header metrics down.
+                .lineLimit(1)
         }
     }
 
@@ -437,21 +485,24 @@ struct SidebarView: View {
     }
 
     private var bandFilterPicker: some View {
-        Picker("Band", selection: bindingToSelectedBand) {
-            ForEach(WiFiBandFilter.allCases) { filter in
-                Text(filter.title).tag(filter)
-            }
-        }
-        .pickerStyle(.segmented)
-        .controlSize(.small)
-        .frame(maxWidth: 260)
-    }
+        // Hand-rolled segmented row (see SegmentedSelector): SwiftUI's
+        // segmented Picker glitched inside this sidebar and repeatedly
+        // squeezed the "Band" label out of the row.
+        @Bindable var navigation = navigation
 
-    private var bindingToSelectedBand: Binding<WiFiBandFilter> {
-        Binding(
-            get: { navigation.selectedBandFilter },
-            set: { navigation.selectedBandFilter = $0 }
-        )
+        return HStack(spacing: 8) {
+            Text("Band")
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+                .lineLimit(1)
+                .fixedSize()
+
+            SegmentedSelector(
+                options: WiFiBandFilter.allCases,
+                selection: $navigation.selectedBandFilter,
+                titleKeyPath: \.title
+            )
+        }
     }
 
     private func isFavorite(_ observation: NetworkObservation) -> Bool {
@@ -559,7 +610,7 @@ private struct NetworkRowView: View {
     var body: some View {
         HStack(alignment: .center, spacing: WiFiBuddyTokens.Spacing.compact) {
             VStack(alignment: .leading, spacing: 6) {
-                HStack(alignment: .center, spacing: 6) {
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Text(observation.displayName)
                         .font(.subheadline.weight(.semibold))
                         .foregroundStyle(observation.hasVisibleName ? .primary : .secondary)
