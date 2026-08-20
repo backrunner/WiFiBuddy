@@ -18,7 +18,6 @@
 		2B289ECB2B26CF49CA367C9D /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A91D2EC600611EA8F9DE3A1C /* InfoPlist.strings */; };
 		34EC4FFA4CA6E3B84BC6550F /* InformationElementParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = C862AFA402FDC6361C6A7458 /* InformationElementParser.swift */; };
 		39D457E2849A328F523EB75B /* PingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 690C26AF561E6B9A4216AF35 /* PingModels.swift */; };
-		4BC20DEA1322698A2E536658 /* LatencyProbeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BDF6F12CC48F79EDED20A2C /* LatencyProbeSession.swift */; };
 		582BB355A5D82B2BE3BCE436 /* WiFiModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C88DBB616FE2F4ED41135DB /* WiFiModels.swift */; };
 		6D9D466ED57F94CA71D4AB68 /* ICMPPingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDCF0109EBADED8538C3A599 /* ICMPPingSession.swift */; };
 		77AB7C4F84838FC7B9D1F621 /* WiFiBuddyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E32FA52B10388A93D41075B4 /* WiFiBuddyApp.swift */; };
@@ -78,7 +77,6 @@
 		783C1CEE6E7D2BA50AD32E05 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		812C5AB36B96AA4CEC4F77C6 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
 		8B612806551A7DC6FECE675D /* region_policies.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = region_policies.json; sourceTree = "<group>"; };
-		8BDF6F12CC48F79EDED20A2C /* LatencyProbeSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LatencyProbeSession.swift; sourceTree = "<group>"; };
 		8E474436D2F40BDBDB54324A /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "pt-BR.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		9105703C6466B788F6A33F88 /* FavoritesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesService.swift; sourceTree = "<group>"; };
 		9321FD93A9479269662D9358 /* WiFiBuddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WiFiBuddy.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -184,7 +182,6 @@
 			children = (
 				9105703C6466B788F6A33F88 /* FavoritesService.swift */,
 				DDCF0109EBADED8538C3A599 /* ICMPPingSession.swift */,
-				8BDF6F12CC48F79EDED20A2C /* LatencyProbeSession.swift */,
 				0C8A60DF049D4B232DDA3F8A /* NetworkServiceDetailsProvider.swift */,
 				C5355B859AED9C58DD23D171 /* RegionPolicyService.swift */,
 				6474611B63526E71B992EEF0 /* WiFiPermissionService.swift */,
@@ -395,7 +392,6 @@
 				6D9D466ED57F94CA71D4AB68 /* ICMPPingSession.swift in Sources */,
 				34EC4FFA4CA6E3B84BC6550F /* InformationElementParser.swift in Sources */,
 				F2A2CD29F456AAC9DBF46D11 /* InspectorView.swift in Sources */,
-				4BC20DEA1322698A2E536658 /* LatencyProbeSession.swift in Sources */,
 				1819C3110647B51EC2F786C0 /* NetworkServiceDetailsProvider.swift in Sources */,
 				39D457E2849A328F523EB75B /* PingModels.swift in Sources */,
 				CB9975D9B7C680D8B8807A26 /* RegionPolicyModels.swift in Sources */,
