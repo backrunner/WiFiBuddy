@@ -1,0 +1,246 @@
+/* App */
+"WiFiBuddy" = "WiFiBuddy";
+
+/* Sidebar */
+"Nearby Wi-Fi" = "Wi-Fi ใกล้เคียง";
+"Discoverable" = "ที่ค้นพบ";
+"Public" = "สาธารณะ";
+"Starred" = "ติดดาว";
+"Sort" = "จัดเรียง";
+"Change list sorting" = "เปลี่ยนการจัดเรียงรายการ";
+"Sort By" = "จัดเรียงตาม";
+"Recommended" = "แนะนำ";
+"Signal Strength" = "ความแรงของสัญญาณ";
+"Name (A–Z)" = "ชื่อ (ก–ฮ)";
+"Channel" = "ช่อง";
+"Region %@" = "ภูมิภาค %@";
+
+/* Network row */
+"Starred network" = "เครือข่ายที่ติดดาว";
+"Currently connected network" = "เครือข่ายที่เชื่อมต่ออยู่";
+"Hidden" = "ซ่อนอยู่";
+"Ch %d" = "ช่อง %d";
+
+/* Signal Map */
+"Signal Map" = "แผนผังสัญญาณ";
+"%d visible networks" = "เครือข่ายที่มองเห็น %d เครือข่าย";
+"%d starred" = "ติดดาว %d เครือข่าย";
+"All Bands" = "ทุกย่านความถี่";
+"No Visible Networks" = "ไม่มีเครือข่ายที่มองเห็น";
+"Scan again or switch to another frequency filter." = "สแกนอีกครั้งหรือเปลี่ยนไปใช้ตัวกรองความถี่อื่น";
+"Signal Map Unavailable" = "แผนผังสัญญาณไม่พร้อมใช้งาน";
+"No Supported Channels" = "ไม่มีช่องที่รองรับ";
+"This band isn't available for the current region or this scan didn't return any legal channels to plot." = "ย่านความถี่นี้ไม่พร้อมใช้งานสำหรับภูมิภาคปัจจุบัน หรือการสแกนครั้งนี้ไม่พบช่องที่ถูกกฎหมายให้แสดง";
+"Hover to preview a network, or click a curve to inspect it." = "เลื่อนเมาส์ไปวางเพื่อดูตัวอย่างเครือข่าย หรือคลิกเส้นโค้งเพื่อตรวจสอบ";
+"Starred networks use a gold outline, while the selected curve carries the strongest emphasis." = "เครือข่ายที่ติดดาวจะใช้เส้นขอบสีทอง ส่วนเส้นโค้งที่เลือกจะถูกเน้นชัดเจนที่สุด";
+
+/* Inspector */
+"Select a Wi-Fi Network" = "เลือกเครือข่าย Wi-Fi";
+"Choose a network from the sidebar or click a signal curve to inspect its details." = "เลือกเครือข่ายจากแถบด้านข้างหรือคลิกเส้นโค้งสัญญาณเพื่อดูรายละเอียด";
+"Live Snapshot" = "ภาพรวมสด";
+"Network Details" = "รายละเอียดเครือข่าย";
+"Observation" = "การสังเกต";
+"Current Link" = "การเชื่อมต่อปัจจุบัน";
+"SSID available" = "มี SSID";
+"SSID hidden" = "SSID ถูกซ่อน";
+"Starred" = "ติดดาว";
+"Owner" = "เชื่อมต่อแล้ว";
+"Connected" = "เชื่อมต่อแล้ว";
+"RSSI" = "RSSI";
+"Noise" = "สัญญาณรบกวน";
+"SNR" = "SNR";
+"Center" = "กลาง";
+"Width" = "ความกว้าง";
+"Security" = "ความปลอดภัย";
+"PHY" = "PHY";
+"SSID" = "SSID";
+"MAC / BSSID" = "MAC / BSSID";
+"Band" = "ย่านความถี่";
+"Center Frequency" = "ความถี่กลาง";
+"Channel Width" = "ความกว้างช่อง";
+"PHY Modes" = "โหมด PHY";
+"Country Code" = "รหัสประเทศ";
+"IBSS" = "IBSS";
+"Yes" = "ใช่";
+"No" = "ไม่";
+"Unknown" = "ไม่ทราบ";
+"Unavailable" = "ไม่พร้อมใช้งาน";
+"Beacon Interval" = "ช่วงเวลา Beacon";
+"Information Elements" = "Information Elements";
+"Interface" = "อินเทอร์เฟซ";
+"Transmit Rate" = "อัตราการส่ง";
+
+/* Empty states */
+"Preparing Wi-Fi Analyzer" = "กำลังเตรียมเครื่องมือวิเคราะห์ Wi-Fi";
+"WiFiBuddy is warming up the scanner and loading your current environment." = "WiFiBuddy กำลังเตรียมเครื่องสแกนและโหลดสภาพแวดล้อมปัจจุบันของคุณ";
+"Scanning Nearby Networks" = "กำลังสแกนเครือข่ายใกล้เคียง";
+"The analyzer is collecting nearby channels and access points now." = "เครื่องมือวิเคราะห์กำลังรวบรวมช่องและจุดเข้าถึงใกล้เคียง";
+"No Wi-Fi Interface" = "ไม่มีอินเทอร์เฟซ Wi-Fi";
+"WiFiBuddy couldn't find a Wi-Fi interface on this Mac." = "WiFiBuddy ไม่พบอินเทอร์เฟซ Wi-Fi บน Mac เครื่องนี้";
+"Wi-Fi Is Turned Off" = "Wi-Fi ถูกปิดอยู่";
+"Turn Wi-Fi back on to populate the analyzer and inspector." = "เปิด Wi-Fi อีกครั้งเพื่อแสดงข้อมูลในตัววิเคราะห์และตัวตรวจสอบ";
+"Scan Failed" = "การสแกนล้มเหลว";
+"Run another scan or move to a location with nearby Wi-Fi activity." = "สแกนอีกครั้งหรือย้ายไปยังตำแหน่งที่มีกิจกรรม Wi-Fi ใกล้เคียง";
+
+/* Permission card */
+"Reveal Network Names" = "แสดงชื่อเครือข่าย";
+"Refreshing Network Names" = "กำลังรีเฟรชชื่อเครือข่าย";
+"Location Access Needed" = "จำเป็นต้องใช้การเข้าถึงตำแหน่ง";
+"Location Services Off" = "บริการระบุตำแหน่งถูกปิด";
+"Allow Access" = "อนุญาตการเข้าถึง";
+"Open Settings" = "เปิดการตั้งค่า";
+"Refreshing…" = "กำลังรีเฟรช…";
+"Applying the new permission to the current scan." = "กำลังใช้การอนุญาตใหม่กับการสแกนปัจจุบัน";
+"Location access reveals SSID and BSSID." = "การเข้าถึงตำแหน่งจะแสดง SSID และ BSSID";
+"WiFiBuddy rescans automatically after access changes." = "WiFiBuddy จะสแกนใหม่อัตโนมัติหลังการเข้าถึงเปลี่ยนแปลง";
+
+/* Settings */
+"Settings" = "การตั้งค่า";
+"Preferences" = "การตั้งค่า";
+"Tune scanning cadence and regulatory behavior for WiFiBuddy." = "ปรับจังหวะการสแกนและพฤติกรรมตามกฎระเบียบของ WiFiBuddy";
+"Appearance" = "รูปลักษณ์";
+"Theme" = "ธีม";
+"Follow System" = "ตามระบบ";
+"Light" = "สว่าง";
+"Dark" = "มืด";
+"Scanning" = "การสแกน";
+"Scan Interval" = "ช่วงเวลาการสแกน";
+"How often WiFiBuddy re-scans nearby access points." = "ความถี่ที่ WiFiBuddy สแกนจุดเข้าถึงใกล้เคียงใหม่";
+"%d sec" = "%d วินาที";
+"Include Hidden Networks" = "รวมเครือข่ายที่ซ่อนอยู่";
+"Show networks that don't broadcast an SSID." = "แสดงเครือข่ายที่ไม่ประกาศ SSID";
+"Region & Compliance" = "ภูมิภาคและการปฏิบัติตามกฎระเบียบ";
+"Region Override" = "แทนที่ภูมิภาค";
+"Automatic" = "อัตโนมัติ";
+"Use Automatic unless you need to simulate another regulatory domain. WiFiBuddy still intersects the selected policy with this Mac's supported channels." = "ใช้แบบอัตโนมัติ เว้นแต่คุณต้องการจำลองโดมนกฎระเบียบอื่น WiFiBuddy จะยังคงรวมนโยบายที่เลือกเข้ากับช่องที่ Mac เครื่องนี้รองรับ";
+"Done" = "เสร็จสิ้น";
+
+/* Toolbar */
+"Run a new Wi-Fi scan now" = "สแกน Wi-Fi ใหม่ตอนนี้";
+"Open WiFiBuddy settings" = "เปิดการตั้งค่า WiFiBuddy";
+
+/* Language card */
+"Language" = "ภาษา";
+"Display Language" = "ภาษาที่แสดง";
+"Changes take effect the next time WiFiBuddy launches." = "การเปลี่ยนแปลงจะมีผลเมื่อเปิด WiFiBuddy ครั้งถัดไป";
+"System Default" = "ค่าเริ่มต้นของระบบ";
+"English" = "English";
+
+/* Additional UI */
+"Copy SSID" = "คัดลอก SSID";
+"Copy BSSID" = "คัดลอก BSSID";
+"Remove Star" = "เอาดาวออก";
+"Star Network" = "ติดดาวเครือข่าย";
+"Listening for networks…" = "กำลังรอฟังเครือข่าย…";
+"%d visible" = "มองเห็น %d เครือข่าย";
+"Nearby metadata is updating now." = "ข้อมูลเมทาดาท้าใกล้เคียงกำลังอัปเดต";
+"Signal levels still work before names are available." = "ระดับสัญญาณยังใช้งานได้ก่อนที่ชื่อจะพร้อมใช้งาน";
+"Nearby networks will appear here after the next scan." = "เครือข่ายใกล้เคียงจะแสดงที่นี่หลังการสแกนครั้งถัดไป";
+"This scan still exposes signal levels even when names stay hidden." = "การสแกนนี้ยังแสดงระดับสัญญาณแม้ชื่อจะถูกซ่อนอยู่";
+"Preparing Network Detail" = "กำลังเตรียมรายละเอียดเครือข่าย";
+"Waiting for the first scan to finish — details will appear as soon as a network is picked up." = "กำลังรอการสแกนครั้งแรกเสร็จสิ้น — รายละเอียดจะแสดงทันทีที่ตรวจพบเครือข่าย";
+"The signal map becomes available once WiFiBuddy can access a Wi-Fi interface." = "แผนผังสัญญาณจะพร้อมใช้งานเมื่อ WiFiBuddy เข้าถึงอินเทอร์เฟซ Wi-Fi ได้";
+"Wi-Fi Is Off" = "Wi-Fi ถูกปิดอยู่";
+"Turn Wi-Fi on to populate the channel graph." = "เปิด Wi-Fi เพื่อแสดงกราฟช่อง";
+"Wi-Fi signal map" = "แผนผังสัญญาณ Wi-Fi";
+"Hover or click a curve to inspect a network" = "เลื่อนเมาส์ไปวางหรือคลิกเส้นโค้งเพื่อตรวจสอบเครือข่าย";
+"Preparing scan…" = "กำลังเตรียมการสแกน…";
+"Scanning nearby networks…" = "กำลังสแกนเครือข่ายใกล้เคียง…";
+"No Wi-Fi interface" = "ไม่มีอินเทอร์เฟซ Wi-Fi";
+"Wi-Fi is off" = "Wi-Fi ถูกปิดอยู่";
+"Scan failed" = "การสแกนล้มเหลว";
+"No networks in range" = "ไม่มีเครือข่ายในระยะ";
+"Just now" = "เมื่อครู่นี้";
+"The Wi-Fi scan couldn't complete. Try again in a moment." = "การสแกน Wi-Fi ไม่สำเร็จ โปรดลองอีกครั้งในอีกสักครู่";
+"%.1f Mbps" = "%.1f Mbps";
+"%.1f ms" = "%.1f ms";
+"%d dBm" = "%d dBm";
+"Open" = "เปิด";
+"WEP" = "WEP";
+"WPA" = "WPA";
+"WPA2" = "WPA2";
+"WPA3" = "WPA3";
+"Mixed" = "ผสม";
+"OWE" = "OWE";
+"Enterprise" = "องค์กร";
+
+/* Region and shared values */
+"Hidden Network" = "เครือข่ายที่ซ่อนอยู่";
+"N/A" = "N/A";
+"Scanning…" = "กำลังสแกน…";
+"Global Conservative Default" = "ค่าเริ่มต้นแบบอนุรักษ์ทั่วโลก";
+"United States" = "สหรัฐอเมริกา";
+"Canada" = "แคนาดา";
+"European Union (ETSI)" = "สหภาพยุโรป (ETSI)";
+"United Kingdom" = "สหราชอาณาจักร";
+"Germany" = "เยอรมนี";
+"France" = "ฝรั่งเศส";
+"Japan" = "ญี่ปุ่น";
+"South Korea" = "เกาหลีใต้";
+"China Mainland" = "จีนแผ่นดินใหญ่";
+"Hong Kong SAR" = "ฮ่องกง";
+"Taiwan" = "ไต้หวัน";
+"Singapore" = "สิงคโปร์";
+"India" = "อินเดีย";
+"Australia" = "ออสเตรเลีย";
+"New Zealand" = "นิวซีแลนด์";
+"Brazil" = "บราซิล";
+"Mexico" = "เม็กซิโก";
+
+/* Inspector additions */
+"Quality" = "คุณภาพ";
+"Excellent" = "ดีเยี่ยม";
+"Good" = "ดี";
+"Fair" = "พอใช้";
+"Weak" = "อ่อน";
+"Interface MAC" = "MAC ของอินเทอร์เฟซ";
+"First Seen" = "พบครั้งแรก";
+"Last Seen" = "พบล่าสุด";
+"Scan Hits" = "จำนวนครั้งที่สแกนพบ";
+"Channel Utilization" = "การใช้งานช่อง";
+"Associated Clients" = "ไคลเอนต์ที่เชื่อมต่อ";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "การสแกน Wi-Fi หมดเวลา รอบถัดไปจะลองใหม่โดยอัตโนมัติ";
+
+/* Signal history and security hints */
+"Signal History" = "ประวัติสัญญาณ";
+"Samples" = "จำนวนตัวอย่าง";
+"Range" = "ช่วง";
+"Same-Channel Networks" = "เครือข่ายที่ใช้ช่องเดียวกัน";
+"This network is open — traffic is not encrypted." = "เครือข่ายนี้เป็นแบบเปิด — การรับส่งข้อมูลไม่ได้เข้ารหัส";
+"WEP is outdated and insecure." = "WEP ล้าสมัยและไม่ปลอดภัย";
+"Signal history chart" = "แผนภูมิประวัติสัญญาณ";
+
+/* Network interfaces */
+"IPv4 Address" = "ที่อยู่ IPv4";
+"IPv6 Address" = "ที่อยู่ IPv6";
+"Subnet Mask" = "ซับเน็ตมาสก์";
+"Router" = "เราเตอร์";
+"DHCP Server" = "เซิร์ฟเวอร์ DHCP";
+"DNS Servers" = "เซิร์ฟเวอร์ DNS";
+"Choose which Wi-Fi interface to scan" = "เลือกอินเทอร์เฟซ Wi-Fi ที่จะสแกน";
+
+/* Stability test */
+"Stability Test" = "ทดสอบเสถียรภาพ";
+"Open a window to probe this connection's stability" = "เปิดหน้าต่างเพื่อทดสอบเสถียรภาพของการเชื่อมต่อนี้";
+"Running" = "กำลังทำงาน";
+"Stopped" = "หยุดแล้ว";
+"Target" = "เป้าหมาย";
+"Gateway" = "เกตเวย์";
+"DNS Server" = "เซิร์ฟเวอร์ DNS";
+"Custom" = "กำหนดเอง";
+"Host or IP address" = "โฮสต์หรือที่อยู่ IP";
+"Packet Loss" = "การสูญเสียแพ็กเก็ต";
+"Avg Latency" = "เวลาแฝงเฉลี่ย";
+"Min" = "ต่ำสุด";
+"Max" = "สูงสุด";
+"Jitter" = "จิตเตอร์";
+"Latency History" = "ประวัติเวลาแฝง";
+"Sent" = "ส่งแล้ว";
+"Received" = "ได้รับแล้ว";
+"Elapsed" = "เวลาที่ผ่านไป";
+"Start Test" = "เริ่มทดสอบ";
+"Stop Test" = "หยุดทดสอบ";
+"Timeout" = "หมดเวลา";
+"Could not resolve the target host." = "ไม่สามารถแปลงชื่อโฮสต์เป้าหมายได้";

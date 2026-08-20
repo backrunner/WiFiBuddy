@@ -1,0 +1,246 @@
+/* App */
+"WiFiBuddy" = "WiFiBuddy";
+
+/* Sidebar */
+"Nearby Wi-Fi" = "Wi-Fi Terdekat";
+"Discoverable" = "Terdeteksi";
+"Public" = "Publik";
+"Starred" = "Berbintang";
+"Sort" = "Urutkan";
+"Change list sorting" = "Ubah pengurutan daftar";
+"Sort By" = "Urutkan Berdasarkan";
+"Recommended" = "Direkomendasikan";
+"Signal Strength" = "Kekuatan Sinyal";
+"Name (A–Z)" = "Nama (A–Z)";
+"Channel" = "Saluran";
+"Region %@" = "Wilayah %@";
+
+/* Network row */
+"Starred network" = "Jaringan berbintang";
+"Currently connected network" = "Jaringan yang sedang terhubung";
+"Hidden" = "Tersembunyi";
+"Ch %d" = "Sal %d";
+
+/* Signal Map */
+"Signal Map" = "Peta Sinyal";
+"%d visible networks" = "%d jaringan terlihat";
+"%d starred" = "%d berbintang";
+"All Bands" = "Semua Band";
+"No Visible Networks" = "Tidak Ada Jaringan Terlihat";
+"Scan again or switch to another frequency filter." = "Pindai lagi atau beralih ke filter frekuensi lain.";
+"Signal Map Unavailable" = "Peta Sinyal Tidak Tersedia";
+"No Supported Channels" = "Tidak Ada Saluran yang Didukung";
+"This band isn't available for the current region or this scan didn't return any legal channels to plot." = "Band ini tidak tersedia untuk wilayah saat ini atau pemindaian ini tidak menghasilkan saluran legal untuk digambarkan.";
+"Hover to preview a network, or click a curve to inspect it." = "Arahkan kursor untuk melihat pratinjau jaringan, atau klik kurva untuk memeriksanya.";
+"Starred networks use a gold outline, while the selected curve carries the strongest emphasis." = "Jaringan berbintang menggunakan garis tepi emas, sedangkan kurva yang dipilih mendapat penekanan paling kuat.";
+
+/* Inspector */
+"Select a Wi-Fi Network" = "Pilih Jaringan Wi-Fi";
+"Choose a network from the sidebar or click a signal curve to inspect its details." = "Pilih jaringan dari bar samping atau klik kurva sinyal untuk memeriksa detailnya.";
+"Live Snapshot" = "Snapshot Langsung";
+"Network Details" = "Detail Jaringan";
+"Observation" = "Pengamatan";
+"Current Link" = "Tautan Saat Ini";
+"SSID available" = "SSID tersedia";
+"SSID hidden" = "SSID tersembunyi";
+"Starred" = "Berbintang";
+"Owner" = "Terhubung";
+"Connected" = "Terhubung";
+"RSSI" = "RSSI";
+"Noise" = "Derau";
+"SNR" = "SNR";
+"Center" = "Pusat";
+"Width" = "Lebar";
+"Security" = "Keamanan";
+"PHY" = "PHY";
+"SSID" = "SSID";
+"MAC / BSSID" = "MAC / BSSID";
+"Band" = "Band";
+"Center Frequency" = "Frekuensi Pusat";
+"Channel Width" = "Lebar Saluran";
+"PHY Modes" = "Mode PHY";
+"Country Code" = "Kode Negara";
+"IBSS" = "IBSS";
+"Yes" = "Ya";
+"No" = "Tidak";
+"Unknown" = "Tidak Diketahui";
+"Unavailable" = "Tidak Tersedia";
+"Beacon Interval" = "Interval Beacon";
+"Information Elements" = "Elemen Informasi";
+"Interface" = "Antarmuka";
+"Transmit Rate" = "Laju Transmisi";
+
+/* Empty states */
+"Preparing Wi-Fi Analyzer" = "Menyiapkan Penganalisis Wi-Fi";
+"WiFiBuddy is warming up the scanner and loading your current environment." = "WiFiBuddy sedang menyiapkan pemindai dan memuat lingkungan Anda saat ini.";
+"Scanning Nearby Networks" = "Memindai Jaringan Terdekat";
+"The analyzer is collecting nearby channels and access points now." = "Penganalisis sedang mengumpulkan saluran dan titik akses terdekat sekarang.";
+"No Wi-Fi Interface" = "Tidak Ada Antarmuka Wi-Fi";
+"WiFiBuddy couldn't find a Wi-Fi interface on this Mac." = "WiFiBuddy tidak dapat menemukan antarmuka Wi-Fi di Mac ini.";
+"Wi-Fi Is Turned Off" = "Wi-Fi Dimatikan";
+"Turn Wi-Fi back on to populate the analyzer and inspector." = "Nyalakan kembali Wi-Fi untuk mengisi penganalisis dan inspektur.";
+"Scan Failed" = "Pemindaian Gagal";
+"Run another scan or move to a location with nearby Wi-Fi activity." = "Jalankan pemindaian lain atau pindah ke lokasi dengan aktivitas Wi-Fi terdekat.";
+
+/* Permission card */
+"Reveal Network Names" = "Tampilkan Nama Jaringan";
+"Refreshing Network Names" = "Menyegarkan Nama Jaringan";
+"Location Access Needed" = "Akses Lokasi Diperlukan";
+"Location Services Off" = "Layanan Lokasi Mati";
+"Allow Access" = "Izinkan Akses";
+"Open Settings" = "Buka Pengaturan";
+"Refreshing…" = "Menyegarkan…";
+"Applying the new permission to the current scan." = "Menerapkan izin baru ke pemindaian saat ini.";
+"Location access reveals SSID and BSSID." = "Akses lokasi menampilkan SSID dan BSSID.";
+"WiFiBuddy rescans automatically after access changes." = "WiFiBuddy memindai ulang secara otomatis setelah akses berubah.";
+
+/* Settings */
+"Settings" = "Pengaturan";
+"Preferences" = "Preferensi";
+"Tune scanning cadence and regulatory behavior for WiFiBuddy." = "Atur irama pemindaian dan perilaku regulasi untuk WiFiBuddy.";
+"Appearance" = "Tampilan";
+"Theme" = "Tema";
+"Follow System" = "Ikuti Sistem";
+"Light" = "Terang";
+"Dark" = "Gelap";
+"Scanning" = "Pemindaian";
+"Scan Interval" = "Interval Pemindaian";
+"How often WiFiBuddy re-scans nearby access points." = "Seberapa sering WiFiBuddy memindai ulang titik akses terdekat.";
+"%d sec" = "%d dtk";
+"Include Hidden Networks" = "Sertakan Jaringan Tersembunyi";
+"Show networks that don't broadcast an SSID." = "Tampilkan jaringan yang tidak menyiarkan SSID.";
+"Region & Compliance" = "Wilayah & Kepatuhan";
+"Region Override" = "Penggantian Wilayah";
+"Automatic" = "Otomatis";
+"Use Automatic unless you need to simulate another regulatory domain. WiFiBuddy still intersects the selected policy with this Mac's supported channels." = "Gunakan Otomatis kecuali Anda perlu mensimulasikan domain regulasi lain. WiFiBuddy tetap mengiriskan kebijakan yang dipilih dengan saluran yang didukung Mac ini.";
+"Done" = "Selesai";
+
+/* Toolbar */
+"Run a new Wi-Fi scan now" = "Jalankan pemindaian Wi-Fi baru sekarang";
+"Open WiFiBuddy settings" = "Buka pengaturan WiFiBuddy";
+
+/* Language card */
+"Language" = "Bahasa";
+"Display Language" = "Bahasa Tampilan";
+"Changes take effect the next time WiFiBuddy launches." = "Perubahan berlaku saat WiFiBuddy dibuka berikutnya.";
+"System Default" = "Default Sistem";
+"English" = "Inggris";
+
+/* Additional UI */
+"Copy SSID" = "Salin SSID";
+"Copy BSSID" = "Salin BSSID";
+"Remove Star" = "Hapus Bintang";
+"Star Network" = "Beri Bintang pada Jaringan";
+"Listening for networks…" = "Mendengarkan jaringan…";
+"%d visible" = "%d terlihat";
+"Nearby metadata is updating now." = "Metadata terdekat sedang diperbarui sekarang.";
+"Signal levels still work before names are available." = "Level sinyal tetap berfungsi sebelum nama tersedia.";
+"Nearby networks will appear here after the next scan." = "Jaringan terdekat akan muncul di sini setelah pemindaian berikutnya.";
+"This scan still exposes signal levels even when names stay hidden." = "Pemindaian ini tetap menampilkan level sinyal meskipun nama tetap tersembunyi.";
+"Preparing Network Detail" = "Menyiapkan Detail Jaringan";
+"Waiting for the first scan to finish — details will appear as soon as a network is picked up." = "Menunggu pemindaian pertama selesai — detail akan muncul segera setelah jaringan terdeteksi.";
+"The signal map becomes available once WiFiBuddy can access a Wi-Fi interface." = "Peta sinyal akan tersedia setelah WiFiBuddy dapat mengakses antarmuka Wi-Fi.";
+"Wi-Fi Is Off" = "Wi-Fi Mati";
+"Turn Wi-Fi on to populate the channel graph." = "Nyalakan Wi-Fi untuk mengisi grafik saluran.";
+"Wi-Fi signal map" = "Peta sinyal Wi-Fi";
+"Hover or click a curve to inspect a network" = "Arahkan kursor atau klik kurva untuk memeriksa jaringan";
+"Preparing scan…" = "Menyiapkan pemindaian…";
+"Scanning nearby networks…" = "Memindai jaringan terdekat…";
+"No Wi-Fi interface" = "Tidak ada antarmuka Wi-Fi";
+"Wi-Fi is off" = "Wi-Fi mati";
+"Scan failed" = "Pemindaian gagal";
+"No networks in range" = "Tidak ada jaringan dalam jangkauan";
+"Just now" = "Baru saja";
+"The Wi-Fi scan couldn't complete. Try again in a moment." = "Pemindaian Wi-Fi tidak dapat diselesaikan. Coba lagi sebentar lagi.";
+"%.1f Mbps" = "%.1f Mbps";
+"%.1f ms" = "%.1f ms";
+"%d dBm" = "%d dBm";
+"Open" = "Terbuka";
+"WEP" = "WEP";
+"WPA" = "WPA";
+"WPA2" = "WPA2";
+"WPA3" = "WPA3";
+"Mixed" = "Campuran";
+"OWE" = "OWE";
+"Enterprise" = "Enterprise";
+
+/* Region and shared values */
+"Hidden Network" = "Jaringan Tersembunyi";
+"N/A" = "N/A";
+"Scanning…" = "Memindai…";
+"Global Conservative Default" = "Default Konservatif Global";
+"United States" = "Amerika Serikat";
+"Canada" = "Kanada";
+"European Union (ETSI)" = "Uni Eropa (ETSI)";
+"United Kingdom" = "Inggris Raya";
+"Germany" = "Jerman";
+"France" = "Prancis";
+"Japan" = "Jepang";
+"South Korea" = "Korea Selatan";
+"China Mainland" = "Tiongkok Daratan";
+"Hong Kong SAR" = "Hong Kong SAR";
+"Taiwan" = "Taiwan";
+"Singapore" = "Singapura";
+"India" = "India";
+"Australia" = "Australia";
+"New Zealand" = "Selandia Baru";
+"Brazil" = "Brasil";
+"Mexico" = "Meksiko";
+
+/* Inspector additions */
+"Quality" = "Kualitas";
+"Excellent" = "Sangat Baik";
+"Good" = "Baik";
+"Fair" = "Cukup";
+"Weak" = "Lemah";
+"Interface MAC" = "MAC Antarmuka";
+"First Seen" = "Pertama Terlihat";
+"Last Seen" = "Terakhir Terlihat";
+"Scan Hits" = "Hit Pemindaian";
+"Channel Utilization" = "Utilisasi Saluran";
+"Associated Clients" = "Klien Terasosiasi";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "Pemindaian Wi-Fi kehabisan waktu. Pemindaian berikutnya akan mencoba ulang secara otomatis.";
+
+/* Signal history and security hints */
+"Signal History" = "Riwayat Sinyal";
+"Samples" = "Sampel";
+"Range" = "Rentang";
+"Same-Channel Networks" = "Jaringan Saluran yang Sama";
+"This network is open — traffic is not encrypted." = "Jaringan ini terbuka — lalu lintas tidak dienkripsi.";
+"WEP is outdated and insecure." = "WEP sudah usang dan tidak aman.";
+"Signal history chart" = "Bagan riwayat sinyal";
+
+/* Network interfaces */
+"IPv4 Address" = "Alamat IPv4";
+"IPv6 Address" = "Alamat IPv6";
+"Subnet Mask" = "Subnet Mask";
+"Router" = "Router";
+"DHCP Server" = "Server DHCP";
+"DNS Servers" = "Server DNS";
+"Choose which Wi-Fi interface to scan" = "Pilih antarmuka Wi-Fi yang akan dipindai";
+
+/* Stability test */
+"Stability Test" = "Uji stabilitas";
+"Open a window to probe this connection's stability" = "Buka jendela untuk menguji stabilitas koneksi ini";
+"Running" = "Berjalan";
+"Stopped" = "Dihentikan";
+"Target" = "Target";
+"Gateway" = "Gateway";
+"DNS Server" = "Server DNS";
+"Custom" = "Kustom";
+"Host or IP address" = "Host atau alamat IP";
+"Packet Loss" = "Kehilangan paket";
+"Avg Latency" = "Latensi rata-rata";
+"Min" = "Min";
+"Max" = "Maks";
+"Jitter" = "Jitter";
+"Latency History" = "Riwayat latensi";
+"Sent" = "Terkirim";
+"Received" = "Diterima";
+"Elapsed" = "Berlalu";
+"Start Test" = "Mulai uji";
+"Stop Test" = "Hentikan uji";
+"Timeout" = "Waktu habis";
+"Could not resolve the target host." = "Tidak dapat me-resolve host target.";

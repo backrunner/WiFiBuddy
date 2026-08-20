@@ -1,0 +1,4 @@
+"NSLocationWhenInUseUsageDescription" = "WiFiBuddy gebruikt locatietoegang om Wi-Fi-metadata zoals SSID, BSSID en landcode te lezen en om regiospecifieke kanaalaanbevelingen te genereren.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "WiFiBuddy houdt locatietoegang altijd ingeschakeld, zodat Wi-Fi-metadata (SSID, BSSID, landcode) bij elke scan beschikbaar blijven zonder dat je bij elke start opnieuw om toestemming wordt gevraagd.";
+"NSLocationUsageDescription" = "WiFiBuddy gebruikt locatietoegang om Wi-Fi-metadata zoals SSID, BSSID en landcode te lezen voor regiospecifieke kanaalaanbevelingen.";
+"NSLocalNetworkUsageDescription" = "WiFiBuddy test je router of DNS-server op het lokale netwerk om de stabiliteit van de verbinding (latentie, jitter en pakketverlies) te meten.";

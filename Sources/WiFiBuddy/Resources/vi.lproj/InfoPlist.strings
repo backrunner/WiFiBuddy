@@ -1,0 +1,4 @@
+"NSLocationWhenInUseUsageDescription" = "WiFiBuddy sử dụng quyền truy cập vị trí để đọc siêu dữ liệu Wi-Fi như SSID, BSSID, mã quốc gia, và để đưa ra đề xuất kênh phù hợp với khu vực.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "WiFiBuddy giữ quyền truy cập vị trí luôn bật để siêu dữ liệu Wi-Fi (SSID, BSSID, mã quốc gia) luôn khả dụng qua các lần quét mà không cần hỏi lại bạn mỗi lần khởi động.";
+"NSLocationUsageDescription" = "WiFiBuddy sử dụng quyền truy cập vị trí để đọc siêu dữ liệu Wi-Fi như SSID, BSSID và mã quốc gia nhằm đề xuất kênh phù hợp với khu vực.";
+"NSLocalNetworkUsageDescription" = "WiFiBuddy thăm dò bộ định tuyến hoặc máy chủ DNS của bạn trên mạng cục bộ để đo độ ổn định kết nối (độ trễ, jitter và mất gói).";

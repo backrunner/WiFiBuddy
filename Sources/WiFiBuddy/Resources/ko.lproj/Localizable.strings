@@ -3,8 +3,8 @@
 
 /* Sidebar */
 "Nearby Wi-Fi" = "주변 Wi-Fi";
-"Visible" = "감지됨";
-"Named" = "이름 있음";
+"Discoverable" = "검색 가능";
+"Public" = "공개";
 "Starred" = "즐겨찾기";
 "Sort" = "정렬";
 "Change list sorting" = "목록 정렬 변경";
@@ -44,7 +44,9 @@
 "SSID available" = "SSID 표시됨";
 "SSID hidden" = "SSID 숨김";
 "Starred" = "즐겨찾기";
-"Owner" = "내 네트워크";
+"Owner" = "연결됨";
+"Connected" = "연결됨";
+"Connected" = "연결됨";
 "RSSI" = "RSSI";
 "Noise" = "잡음";
 "SNR" = "SNR";
@@ -185,3 +187,61 @@
 "New Zealand" = "뉴질랜드";
 "Brazil" = "브라질";
 "Mexico" = "멕시코";
+
+/* Inspector additions */
+"Quality" = "품질";
+"Excellent" = "매우 좋음";
+"Good" = "좋음";
+"Fair" = "보통";
+"Weak" = "약함";
+"Interface MAC" = "인터페이스 MAC";
+"First Seen" = "처음 감지됨";
+"Last Seen" = "마지막 감지됨";
+"Scan Hits" = "스캔 감지 횟수";
+"Channel Utilization" = "채널 사용률";
+"Associated Clients" = "연결된 클라이언트";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "Wi-Fi 스캔 시간이 초과되었습니다. 다음 스캔에서 자동으로 다시 시도합니다.";
+
+/* Signal history and security hints */
+"Signal History" = "신호 기록";
+"Samples" = "샘플 수";
+"Range" = "범위";
+"Same-Channel Networks" = "동일 채널 네트워크";
+"This network is open — traffic is not encrypted." = "이 네트워크는 개방형입니다. 트래픽이 암호화되지 않습니다.";
+"WEP is outdated and insecure." = "WEP는 구식이며 안전하지 않습니다.";
+"Signal history chart" = "신호 기록 차트";
+
+/* Network interfaces */
+"IPv4 Address" = "IPv4 주소";
+"IPv6 Address" = "IPv6 주소";
+"Subnet Mask" = "서브넷 마스크";
+"Router" = "라우터";
+"DHCP Server" = "DHCP 서버";
+"DNS Servers" = "DNS 서버";
+"Choose which Wi-Fi interface to scan" = "스캔할 Wi-Fi 인터페이스 선택";
+
+/* Stability test */
+"Stability Test" = "안정성 테스트";
+"Open a window to probe this connection's stability" = "이 연결의 안정성을 테스트하는 창 열기";
+"Running" = "실행 중";
+"Stopped" = "중지됨";
+"Target" = "대상";
+"Gateway" = "게이트웨이";
+"DNS Server" = "DNS 서버";
+"Custom" = "사용자 지정";
+"Host or IP address" = "호스트 또는 IP 주소";
+"Packet Loss" = "패킷 손실";
+"Avg Latency" = "평균 지연";
+"Min" = "최소";
+"Max" = "최대";
+"Jitter" = "지터";
+"Latency History" = "지연 기록";
+"Sent" = "전송";
+"Received" = "수신";
+"Elapsed" = "경과 시간";
+"Start Test" = "테스트 시작";
+"Stop Test" = "테스트 중지";
+"Timeout" = "시간 초과";
+"Could not resolve the target host." = "대상 호스트를 확인할 수 없습니다.";

@@ -1,0 +1,245 @@
+/* App */
+"WiFiBuddy" = "WiFiBuddy";
+
+/* Sidebar */
+"Nearby Wi-Fi" = "Wi-Fi lân cận";
+"Discoverable" = "Phát hiện được";
+"Public" = "Công khai";
+"Starred" = "Đã gắn sao";
+"Sort" = "Sắp xếp";
+"Change list sorting" = "Thay đổi cách sắp xếp danh sách";
+"Sort By" = "Sắp xếp theo";
+"Recommended" = "Được đề xuất";
+"Signal Strength" = "Cường độ tín hiệu";
+"Name (A–Z)" = "Tên (A–Z)";
+"Channel" = "Kênh";
+"Region %@" = "Khu vực %@";
+
+/* Network row */
+"Starred network" = "Mạng đã gắn sao";
+"Currently connected network" = "Mạng đang kết nối";
+"Hidden" = "Ẩn";
+"Ch %d" = "Kênh %d";
+
+/* Signal Map */
+"Signal Map" = "Bản đồ tín hiệu";
+"%d visible networks" = "%d mạng hiển thị";
+"%d starred" = "%d đã gắn sao";
+"All Bands" = "Mọi băng tần";
+"No Visible Networks" = "Không có mạng hiển thị";
+"Scan again or switch to another frequency filter." = "Quét lại hoặc chuyển sang bộ lọc tần số khác.";
+"Signal Map Unavailable" = "Bản đồ tín hiệu không khả dụng";
+"No Supported Channels" = "Không có kênh được hỗ trợ";
+"This band isn't available for the current region or this scan didn't return any legal channels to plot." = "Băng tần này không khả dụng ở khu vực hiện tại hoặc lần quét này không trả về kênh hợp lệ nào để vẽ.";
+"Hover to preview a network, or click a curve to inspect it." = "Di chuột để xem trước mạng, hoặc bấm vào đường cong để xem chi tiết.";
+"Starred networks use a gold outline, while the selected curve carries the strongest emphasis." = "Mạng đã gắn sao có viền vàng, còn đường cong được chọn được nhấn mạnh nhất.";
+
+/* Inspector */
+"Select a Wi-Fi Network" = "Chọn mạng Wi-Fi";
+"Choose a network from the sidebar or click a signal curve to inspect its details." = "Chọn mạng từ thanh bên hoặc bấm vào đường cong tín hiệu để xem chi tiết.";
+"Live Snapshot" = "Ảnh chụp trực tiếp";
+"Network Details" = "Chi tiết mạng";
+"Observation" = "Quan sát";
+"Current Link" = "Liên kết hiện tại";
+"SSID available" = "Có SSID";
+"SSID hidden" = "SSID bị ẩn";
+"Starred" = "Đã gắn sao";
+"Owner" = "Chủ sở hữu";
+"RSSI" = "RSSI";
+"Noise" = "Nhiễu";
+"SNR" = "SNR";
+"Center" = "Trung tâm";
+"Width" = "Độ rộng";
+"Security" = "Bảo mật";
+"PHY" = "PHY";
+"SSID" = "SSID";
+"MAC / BSSID" = "MAC / BSSID";
+"Band" = "Băng tần";
+"Center Frequency" = "Tần số trung tâm";
+"Channel Width" = "Độ rộng kênh";
+"PHY Modes" = "Chế độ PHY";
+"Country Code" = "Mã quốc gia";
+"IBSS" = "IBSS";
+"Yes" = "Có";
+"No" = "Không";
+"Unknown" = "Không rõ";
+"Unavailable" = "Không khả dụng";
+"Beacon Interval" = "Khoảng beacon";
+"Information Elements" = "Phần tử thông tin";
+"Interface" = "Giao diện";
+"Transmit Rate" = "Tốc độ truyền";
+
+/* Empty states */
+"Preparing Wi-Fi Analyzer" = "Đang chuẩn bị trình phân tích Wi-Fi";
+"WiFiBuddy is warming up the scanner and loading your current environment." = "WiFiBuddy đang khởi động trình quét và tải môi trường hiện tại của bạn.";
+"Scanning Nearby Networks" = "Đang quét mạng lân cận";
+"The analyzer is collecting nearby channels and access points now." = "Trình phân tích đang thu thập các kênh và điểm truy cập lân cận.";
+"No Wi-Fi Interface" = "Không có giao diện Wi-Fi";
+"WiFiBuddy couldn't find a Wi-Fi interface on this Mac." = "WiFiBuddy không tìm thấy giao diện Wi-Fi trên máy Mac này.";
+"Wi-Fi Is Turned Off" = "Wi-Fi đang tắt";
+"Turn Wi-Fi back on to populate the analyzer and inspector." = "Bật lại Wi-Fi để nạp dữ liệu cho trình phân tích và trình kiểm tra.";
+"Scan Failed" = "Quét thất bại";
+"Run another scan or move to a location with nearby Wi-Fi activity." = "Quét lại hoặc di chuyển đến nơi có hoạt động Wi-Fi lân cận.";
+
+/* Permission card */
+"Reveal Network Names" = "Hiện tên mạng";
+"Refreshing Network Names" = "Đang làm mới tên mạng";
+"Location Access Needed" = "Cần quyền truy cập vị trí";
+"Location Services Off" = "Dịch vụ định vị đang tắt";
+"Allow Access" = "Cho phép truy cập";
+"Open Settings" = "Mở Cài đặt";
+"Refreshing…" = "Đang làm mới…";
+"Applying the new permission to the current scan." = "Đang áp dụng quyền mới cho lần quét hiện tại.";
+"Location access reveals SSID and BSSID." = "Quyền truy cập vị trí giúp hiển thị SSID và BSSID.";
+"WiFiBuddy rescans automatically after access changes." = "WiFiBuddy tự động quét lại sau khi quyền truy cập thay đổi.";
+
+/* Settings */
+"Settings" = "Cài đặt";
+"Preferences" = "Tùy chọn";
+"Tune scanning cadence and regulatory behavior for WiFiBuddy." = "Điều chỉnh nhịp quét và hành vi tuân thủ quy định cho WiFiBuddy.";
+"Appearance" = "Giao diện";
+"Theme" = "Chủ đề";
+"Follow System" = "Theo hệ thống";
+"Light" = "Sáng";
+"Dark" = "Tối";
+"Scanning" = "Quét";
+"Scan Interval" = "Khoảng quét";
+"How often WiFiBuddy re-scans nearby access points." = "Tần suất WiFiBuddy quét lại các điểm truy cập lân cận.";
+"%d sec" = "%d giây";
+"Include Hidden Networks" = "Bao gồm mạng ẩn";
+"Show networks that don't broadcast an SSID." = "Hiển thị các mạng không phát SSID.";
+"Region & Compliance" = "Khu vực & Tuân thủ";
+"Region Override" = "Ghi đè khu vực";
+"Automatic" = "Tự động";
+"Use Automatic unless you need to simulate another regulatory domain. WiFiBuddy still intersects the selected policy with this Mac's supported channels." = "Dùng Tự động trừ khi bạn cần mô phỏng miền quy định khác. WiFiBuddy vẫn giao chính sách đã chọn với các kênh mà máy Mac này hỗ trợ.";
+"Done" = "Xong";
+
+/* Toolbar */
+"Run a new Wi-Fi scan now" = "Chạy quét Wi-Fi mới ngay bây giờ";
+"Open WiFiBuddy settings" = "Mở cài đặt WiFiBuddy";
+
+/* Language card */
+"Language" = "Ngôn ngữ";
+"Display Language" = "Ngôn ngữ hiển thị";
+"Changes take effect the next time WiFiBuddy launches." = "Thay đổi có hiệu lực vào lần khởi động WiFiBuddy tiếp theo.";
+"System Default" = "Mặc định hệ thống";
+"English" = "Tiếng Anh";
+
+/* Additional UI */
+"Copy SSID" = "Sao chép SSID";
+"Copy BSSID" = "Sao chép BSSID";
+"Remove Star" = "Bỏ gắn sao";
+"Star Network" = "Gắn sao mạng";
+"Listening for networks…" = "Đang lắng nghe mạng…";
+"%d visible" = "%d hiển thị";
+"Nearby metadata is updating now." = "Siêu dữ liệu lân cận đang được cập nhật.";
+"Signal levels still work before names are available." = "Mức tín hiệu vẫn hoạt động trước khi có tên.";
+"Nearby networks will appear here after the next scan." = "Mạng lân cận sẽ xuất hiện ở đây sau lần quét tiếp theo.";
+"This scan still exposes signal levels even when names stay hidden." = "Lần quét này vẫn hiển thị mức tín hiệu ngay cả khi tên bị ẩn.";
+"Preparing Network Detail" = "Đang chuẩn bị chi tiết mạng";
+"Waiting for the first scan to finish — details will appear as soon as a network is picked up." = "Đang chờ lần quét đầu tiên hoàn tất — chi tiết sẽ xuất hiện ngay khi phát hiện mạng.";
+"The signal map becomes available once WiFiBuddy can access a Wi-Fi interface." = "Bản đồ tín hiệu sẽ khả dụng khi WiFiBuddy truy cập được giao diện Wi-Fi.";
+"Wi-Fi Is Off" = "Wi-Fi đang tắt";
+"Turn Wi-Fi on to populate the channel graph." = "Bật Wi-Fi để nạp dữ liệu cho đồ thị kênh.";
+"Wi-Fi signal map" = "Bản đồ tín hiệu Wi-Fi";
+"Hover or click a curve to inspect a network" = "Di chuột hoặc bấm vào đường cong để xem chi tiết mạng";
+"Preparing scan…" = "Đang chuẩn bị quét…";
+"Scanning nearby networks…" = "Đang quét mạng lân cận…";
+"No Wi-Fi interface" = "Không có giao diện Wi-Fi";
+"Wi-Fi is off" = "Wi-Fi đang tắt";
+"Scan failed" = "Quét thất bại";
+"No networks in range" = "Không có mạng trong phạm vi";
+"Just now" = "Vừa xong";
+"The Wi-Fi scan couldn't complete. Try again in a moment." = "Không thể hoàn tất quét Wi-Fi. Hãy thử lại sau ít phút.";
+"%.1f Mbps" = "%.1f Mbps";
+"%.1f ms" = "%.1f ms";
+"%d dBm" = "%d dBm";
+"Open" = "Mở";
+"WEP" = "WEP";
+"WPA" = "WPA";
+"WPA2" = "WPA2";
+"WPA3" = "WPA3";
+"Mixed" = "Hỗn hợp";
+"OWE" = "OWE";
+"Enterprise" = "Doanh nghiệp";
+
+/* Region and shared values */
+"Hidden Network" = "Mạng ẩn";
+"N/A" = "N/A";
+"Scanning…" = "Đang quét…";
+"Global Conservative Default" = "Mặc định thận trọng toàn cầu";
+"United States" = "Hoa Kỳ";
+"Canada" = "Canada";
+"European Union (ETSI)" = "Liên minh châu Âu (ETSI)";
+"United Kingdom" = "Vương quốc Anh";
+"Germany" = "Đức";
+"France" = "Pháp";
+"Japan" = "Nhật Bản";
+"South Korea" = "Hàn Quốc";
+"China Mainland" = "Trung Quốc đại lục";
+"Hong Kong SAR" = "Đặc khu Hồng Kông";
+"Taiwan" = "Đài Loan";
+"Singapore" = "Singapore";
+"India" = "Ấn Độ";
+"Australia" = "Úc";
+"New Zealand" = "New Zealand";
+"Brazil" = "Brazil";
+"Mexico" = "Mexico";
+
+/* Inspector additions */
+"Quality" = "Chất lượng";
+"Excellent" = "Xuất sắc";
+"Good" = "Tốt";
+"Fair" = "Khá";
+"Weak" = "Yếu";
+"Interface MAC" = "MAC giao diện";
+"First Seen" = "Lần đầu thấy";
+"Last Seen" = "Lần cuối thấy";
+"Scan Hits" = "Số lần quét thấy";
+"Channel Utilization" = "Mức sử dụng kênh";
+"Associated Clients" = "Máy khách đã liên kết";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "Quét Wi-Fi đã hết thời gian chờ. Lần quét tiếp theo sẽ tự động thử lại.";
+
+/* Signal history and security hints */
+"Signal History" = "Lịch sử tín hiệu";
+"Samples" = "Số mẫu";
+"Range" = "Khoảng";
+"Same-Channel Networks" = "Mạng cùng kênh";
+"This network is open — traffic is not encrypted." = "Mạng này mở — lưu lượng không được mã hóa.";
+"WEP is outdated and insecure." = "WEP đã lỗi thời và không an toàn.";
+"Signal history chart" = "Biểu đồ lịch sử tín hiệu";
+
+/* Network interfaces */
+"IPv4 Address" = "Địa chỉ IPv4";
+"IPv6 Address" = "Địa chỉ IPv6";
+"Subnet Mask" = "Subnet Mask";
+"Router" = "Bộ định tuyến";
+"DHCP Server" = "Máy chủ DHCP";
+"DNS Servers" = "Máy chủ DNS";
+"Choose which Wi-Fi interface to scan" = "Chọn giao diện Wi-Fi để quét";
+
+/* Stability test */
+"Stability Test" = "Kiểm tra độ ổn định";
+"Open a window to probe this connection's stability" = "Mở cửa sổ để kiểm tra độ ổn định của kết nối này";
+"Running" = "Đang chạy";
+"Stopped" = "Đã dừng";
+"Target" = "Mục tiêu";
+"Gateway" = "Cổng mặc định";
+"DNS Server" = "Máy chủ DNS";
+"Custom" = "Tùy chỉnh";
+"Host or IP address" = "Máy chủ hoặc địa chỉ IP";
+"Packet Loss" = "Mất gói";
+"Avg Latency" = "Độ trễ TB";
+"Min" = "Nhỏ nhất";
+"Max" = "Lớn nhất";
+"Jitter" = "Jitter";
+"Latency History" = "Lịch sử độ trễ";
+"Sent" = "Đã gửi";
+"Received" = "Đã nhận";
+"Elapsed" = "Đã trôi qua";
+"Start Test" = "Bắt đầu kiểm tra";
+"Stop Test" = "Dừng kiểm tra";
+"Timeout" = "Hết thời gian";
+"Could not resolve the target host." = "Không thể phân giải máy chủ đích.";

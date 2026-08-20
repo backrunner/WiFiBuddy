@@ -1,0 +1,246 @@
+/* App */
+"WiFiBuddy" = "WiFiBuddy";
+
+/* Sidebar */
+"Nearby Wi-Fi" = "Wi-Fi поблизу";
+"Discoverable" = "Знайдені";
+"Public" = "Публічні";
+"Starred" = "Обрані";
+"Sort" = "Сортувати";
+"Change list sorting" = "Змінити сортування списку";
+"Sort By" = "Сортувати за";
+"Recommended" = "Рекомендоване";
+"Signal Strength" = "Рівень сигналу";
+"Name (A–Z)" = "Назва (А–Я)";
+"Channel" = "Канал";
+"Region %@" = "Регіон: %@";
+
+/* Network row */
+"Starred network" = "Обрана мережа";
+"Currently connected network" = "Поточна підключена мережа";
+"Hidden" = "Прихована";
+"Ch %d" = "Канал %d";
+
+/* Signal Map */
+"Signal Map" = "Карта сигналів";
+"%d visible networks" = "Видимі мережі: %d";
+"%d starred" = "Обрані: %d";
+"All Bands" = "Усі діапазони";
+"No Visible Networks" = "Немає видимих мереж";
+"Scan again or switch to another frequency filter." = "Повторіть сканування або виберіть інший фільтр частот.";
+"Signal Map Unavailable" = "Карта сигналів недоступна";
+"No Supported Channels" = "Немає підтримуваних каналів";
+"This band isn't available for the current region or this scan didn't return any legal channels to plot." = "Цей діапазон недоступний у поточному регіоні або сканування не повернуло дозволених каналів для відображення.";
+"Hover to preview a network, or click a curve to inspect it." = "Наведіть вказівник для попереднього перегляду мережі або клацніть криву, щоб переглянути деталі.";
+"Starred networks use a gold outline, while the selected curve carries the strongest emphasis." = "Обрані мережі виділяються золотою облямівкою, а вибрана крива — найпомітнішою.";
+
+/* Inspector */
+"Select a Wi-Fi Network" = "Виберіть мережу Wi-Fi";
+"Choose a network from the sidebar or click a signal curve to inspect its details." = "Виберіть мережу на бічній панелі або клацніть криву сигналу, щоб переглянути її деталі.";
+"Live Snapshot" = "Поточний знімок";
+"Network Details" = "Деталі мережі";
+"Observation" = "Спостереження";
+"Current Link" = "Поточне з'єднання";
+"SSID available" = "SSID доступний";
+"SSID hidden" = "SSID прихований";
+"Starred" = "Обрані";
+"Owner" = "Підключено";
+"Connected" = "Підключено";
+"RSSI" = "RSSI";
+"Noise" = "Шум";
+"SNR" = "SNR";
+"Center" = "Центр";
+"Width" = "Ширина";
+"Security" = "Захист";
+"PHY" = "PHY";
+"SSID" = "SSID";
+"MAC / BSSID" = "MAC / BSSID";
+"Band" = "Діапазон";
+"Center Frequency" = "Центральна частота";
+"Channel Width" = "Ширина каналу";
+"PHY Modes" = "Режими PHY";
+"Country Code" = "Код країни";
+"IBSS" = "IBSS";
+"Yes" = "Так";
+"No" = "Ні";
+"Unknown" = "Невідомо";
+"Unavailable" = "Недоступно";
+"Beacon Interval" = "Інтервал маячків";
+"Information Elements" = "Інформаційні елементи";
+"Interface" = "Інтерфейс";
+"Transmit Rate" = "Швидкість передачі";
+
+/* Empty states */
+"Preparing Wi-Fi Analyzer" = "Підготовка аналізатора Wi-Fi";
+"WiFiBuddy is warming up the scanner and loading your current environment." = "WiFiBuddy запускає сканер і завантажує поточне середовище.";
+"Scanning Nearby Networks" = "Сканування мереж поблизу";
+"The analyzer is collecting nearby channels and access points now." = "Аналізатор зараз збирає інформацію про канали та точки доступу поблизу.";
+"No Wi-Fi Interface" = "Немає інтерфейсу Wi-Fi";
+"WiFiBuddy couldn't find a Wi-Fi interface on this Mac." = "WiFiBuddy не вдалося знайти інтерфейс Wi-Fi на цьому Mac.";
+"Wi-Fi Is Turned Off" = "Wi-Fi вимкнено";
+"Turn Wi-Fi back on to populate the analyzer and inspector." = "Увімкніть Wi-Fi знову, щоб заповнити аналізатор та інспектор.";
+"Scan Failed" = "Сканування не вдалося";
+"Run another scan or move to a location with nearby Wi-Fi activity." = "Запустіть сканування ще раз або перейдіть у місце з активними мережами Wi-Fi поблизу.";
+
+/* Permission card */
+"Reveal Network Names" = "Показати назви мереж";
+"Refreshing Network Names" = "Оновлення назв мереж";
+"Location Access Needed" = "Потрібен доступ до геолокації";
+"Location Services Off" = "Служби геолокації вимкнено";
+"Allow Access" = "Надати доступ";
+"Open Settings" = "Відкрити настройки";
+"Refreshing…" = "Оновлення…";
+"Applying the new permission to the current scan." = "Застосування нового дозволу до поточного сканування.";
+"Location access reveals SSID and BSSID." = "Доступ до геолокації розкриває SSID та BSSID.";
+"WiFiBuddy rescans automatically after access changes." = "WiFiBuddy автоматично повторює сканування після зміни доступу.";
+
+/* Settings */
+"Settings" = "Настройки";
+"Preferences" = "Параметри";
+"Tune scanning cadence and regulatory behavior for WiFiBuddy." = "Налаштуйте періодичність сканування та регуляторну поведінку WiFiBuddy.";
+"Appearance" = "Зовнішній вигляд";
+"Theme" = "Тема";
+"Follow System" = "Як у системі";
+"Light" = "Світла";
+"Dark" = "Темна";
+"Scanning" = "Сканування";
+"Scan Interval" = "Інтервал сканування";
+"How often WiFiBuddy re-scans nearby access points." = "Як часто WiFiBuddy повторно сканує точки доступу поблизу.";
+"%d sec" = "%d с";
+"Include Hidden Networks" = "Включати приховані мережі";
+"Show networks that don't broadcast an SSID." = "Показувати мережі, які не транслюють SSID.";
+"Region & Compliance" = "Регіон і відповідність";
+"Region Override" = "Примусовий регіон";
+"Automatic" = "Автоматично";
+"Use Automatic unless you need to simulate another regulatory domain. WiFiBuddy still intersects the selected policy with this Mac's supported channels." = "Використовуйте «Автоматично», якщо не потрібно імітувати інший регуляторний домен. WiFiBuddy все одно перетинає вибрану політику з каналами, підтримуваними цим Mac.";
+"Done" = "Готово";
+
+/* Toolbar */
+"Run a new Wi-Fi scan now" = "Запустити нове сканування Wi-Fi зараз";
+"Open WiFiBuddy settings" = "Відкрити настройки WiFiBuddy";
+
+/* Language card */
+"Language" = "Мова";
+"Display Language" = "Мова відображення";
+"Changes take effect the next time WiFiBuddy launches." = "Зміни наберуть чинності після наступного запуску WiFiBuddy.";
+"System Default" = "Системна";
+"English" = "Англійська";
+
+/* Additional UI */
+"Copy SSID" = "Копіювати SSID";
+"Copy BSSID" = "Копіювати BSSID";
+"Remove Star" = "Прибрати з обраних";
+"Star Network" = "Додати до обраних";
+"Listening for networks…" = "Пошук мереж…";
+"%d visible" = "Видимі: %d";
+"Nearby metadata is updating now." = "Метадані мереж поблизу зараз оновлюються.";
+"Signal levels still work before names are available." = "Рівні сигналу працюють ще до появи назв.";
+"Nearby networks will appear here after the next scan." = "Мережі поблизу з'являться тут після наступного сканування.";
+"This scan still exposes signal levels even when names stay hidden." = "Це сканування показує рівні сигналу, навіть коли назви приховані.";
+"Preparing Network Detail" = "Підготовка деталей мережі";
+"Waiting for the first scan to finish — details will appear as soon as a network is picked up." = "Очікування завершення першого сканування — деталі з'являться, щойно буде виявлено мережу.";
+"The signal map becomes available once WiFiBuddy can access a Wi-Fi interface." = "Карта сигналів стане доступною, коли WiFiBuddy отримає доступ до інтерфейсу Wi-Fi.";
+"Wi-Fi Is Off" = "Wi-Fi вимкнено";
+"Turn Wi-Fi on to populate the channel graph." = "Увімкніть Wi-Fi, щоб заповнити графік каналів.";
+"Wi-Fi signal map" = "Карта сигналів Wi-Fi";
+"Hover or click a curve to inspect a network" = "Наведіть вказівник або клацніть криву, щоб переглянути мережу";
+"Preparing scan…" = "Підготовка сканування…";
+"Scanning nearby networks…" = "Сканування мереж поблизу…";
+"No Wi-Fi interface" = "Немає інтерфейсу Wi-Fi";
+"Wi-Fi is off" = "Wi-Fi вимкнено";
+"Scan failed" = "Сканування не вдалося";
+"No networks in range" = "Немає мереж у радіусі дії";
+"Just now" = "Щойно";
+"The Wi-Fi scan couldn't complete. Try again in a moment." = "Не вдалося завершити сканування Wi-Fi. Спробуйте ще раз трохи згодом.";
+"%.1f Mbps" = "%.1f Мбіт/с";
+"%.1f ms" = "%.1f мс";
+"%d dBm" = "%d дБм";
+"Open" = "Відкрита";
+"WEP" = "WEP";
+"WPA" = "WPA";
+"WPA2" = "WPA2";
+"WPA3" = "WPA3";
+"Mixed" = "Змішаний";
+"OWE" = "OWE";
+"Enterprise" = "Корпоративний";
+
+/* Region and shared values */
+"Hidden Network" = "Прихована мережа";
+"N/A" = "Н/д";
+"Scanning…" = "Сканування…";
+"Global Conservative Default" = "Глобальне обережне значення";
+"United States" = "Сполучені Штати";
+"Canada" = "Канада";
+"European Union (ETSI)" = "Європейський Союз (ETSI)";
+"United Kingdom" = "Велика Британія";
+"Germany" = "Німеччина";
+"France" = "Франція";
+"Japan" = "Японія";
+"South Korea" = "Південна Корея";
+"China Mainland" = "Материковий Китай";
+"Hong Kong SAR" = "Гонконг";
+"Taiwan" = "Тайвань";
+"Singapore" = "Сінгапур";
+"India" = "Індія";
+"Australia" = "Австралія";
+"New Zealand" = "Нова Зеландія";
+"Brazil" = "Бразилія";
+"Mexico" = "Мексика";
+
+/* Inspector additions */
+"Quality" = "Якість";
+"Excellent" = "Відмінна";
+"Good" = "Добра";
+"Fair" = "Задовільна";
+"Weak" = "Слабка";
+"Interface MAC" = "MAC інтерфейсу";
+"First Seen" = "Першого разу";
+"Last Seen" = "Останнього разу";
+"Scan Hits" = "Збігів сканування";
+"Channel Utilization" = "Завантаженість каналу";
+"Associated Clients" = "Підключені клієнти";
+"%d TU (≈%d ms)" = "%d TU (≈%d мс)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "Час сканування Wi-Fi вичерпано. Наступна спроба відбудеться автоматично.";
+
+/* Signal history and security hints */
+"Signal History" = "Історія сигналу";
+"Samples" = "Зразки";
+"Range" = "Діапазон";
+"Same-Channel Networks" = "Мережі на тому ж каналі";
+"This network is open — traffic is not encrypted." = "Ця мережа відкрита — трафік не шифрується.";
+"WEP is outdated and insecure." = "WEP застарілий і небезпечний.";
+"Signal history chart" = "Графік історії сигналу";
+
+/* Network interfaces */
+"IPv4 Address" = "IPv4-адреса";
+"IPv6 Address" = "IPv6-адреса";
+"Subnet Mask" = "Маска підмережі";
+"Router" = "Маршрутизатор";
+"DHCP Server" = "DHCP-сервер";
+"DNS Servers" = "DNS-сервери";
+"Choose which Wi-Fi interface to scan" = "Виберіть Wi-Fi-інтерфейс для сканування";
+
+/* Stability test */
+"Stability Test" = "Тест стабільності";
+"Open a window to probe this connection's stability" = "Відкрити вікно для перевірки стабільності цього з'єднання";
+"Running" = "Виконується";
+"Stopped" = "Зупинено";
+"Target" = "Ціль";
+"Gateway" = "Шлюз";
+"DNS Server" = "DNS-сервер";
+"Custom" = "Власний";
+"Host or IP address" = "Хост або IP-адреса";
+"Packet Loss" = "Втрата пакетів";
+"Avg Latency" = "Серед. затримка";
+"Min" = "Мін";
+"Max" = "Макс";
+"Jitter" = "Джитер";
+"Latency History" = "Історія затримки";
+"Sent" = "Надіслано";
+"Received" = "Отримано";
+"Elapsed" = "Минуло";
+"Start Test" = "Почати тест";
+"Stop Test" = "Зупинити тест";
+"Timeout" = "Тайм-аут";
+"Could not resolve the target host." = "Не вдалося розв'язати цільовий хост.";

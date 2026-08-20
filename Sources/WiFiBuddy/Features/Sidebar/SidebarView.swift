@@ -624,10 +624,10 @@ private struct NetworkRowView: View {
                     }
 
                     if isCurrentConnection {
-                        Image(systemName: "house.fill")
+                        Image(systemName: "wifi.circle.fill")
                             .font(.system(size: 11, weight: .semibold))
                             .foregroundStyle(.green)
-                            .accessibilityLabel("Currently connected network")
+                            .accessibilityLabel("Connected network")
                     }
 
                     Spacer(minLength: 0)

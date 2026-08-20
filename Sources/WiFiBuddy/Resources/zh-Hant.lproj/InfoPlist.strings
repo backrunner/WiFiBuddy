@@ -1,3 +1,4 @@
 "NSLocationWhenInUseUsageDescription" = "WiFiBuddy 使用位置存取權來讀取 Wi-Fi 中繼資料，例如 SSID、BSSID、國家/地區代碼，並產生符合地區規則的頻道建議。";
 "NSLocationAlwaysAndWhenInUseUsageDescription" = "WiFiBuddy 會保持位置存取權始終啟用，讓 Wi-Fi 中繼資料（SSID、BSSID、國家/地區代碼）在多次掃描中保持可用，而不必每次啟動都重新請求。";
 "NSLocationUsageDescription" = "WiFiBuddy 使用位置存取權來讀取 Wi-Fi 中繼資料，例如 SSID、BSSID 和國家/地區代碼，用於產生符合地區規則的頻道建議。";
+"NSLocalNetworkUsageDescription" = "WiFiBuddy 會在區域網路中探測你的路由器或 DNS 伺服器，以評估連線穩定性（延遲、抖動和封包遺失率）。";

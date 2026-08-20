@@ -7,7 +7,8 @@ extension View {
         permissionService: WiFiPermissionService,
         favoritesService: FavoritesService,
         regionPolicyService: RegionPolicyService,
-        wifiScanService: WiFiScanService
+        wifiScanService: WiFiScanService,
+        stabilityCoordinator: StabilityTestCoordinator
     ) -> some View {
         environment(navigation)
             .environment(settings)
@@ -15,5 +16,6 @@ extension View {
             .environment(favoritesService)
             .environment(regionPolicyService)
             .environment(wifiScanService)
+            .environment(stabilityCoordinator)
     }
 }

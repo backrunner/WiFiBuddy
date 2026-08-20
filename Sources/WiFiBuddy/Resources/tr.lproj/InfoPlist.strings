@@ -1,0 +1,4 @@
+"NSLocationWhenInUseUsageDescription" = "WiFiBuddy, SSID, BSSID, ülke kodu gibi Wi-Fi üst verilerini okumak ve bölgeye duyarlı kanal önerileri oluşturmak için konum erişimini kullanır.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "WiFiBuddy, Wi-Fi üst verilerinin (SSID, BSSID, ülke kodu) taramalar arasında her başlatmada yeniden izin istemeden kullanılabilir kalması için konum erişimini sürekli açık tutar.";
+"NSLocationUsageDescription" = "WiFiBuddy, bölgeye duyarlı kanal önerileri için SSID, BSSID ve ülke kodu gibi Wi-Fi üst verilerini okumak amacıyla konum erişimini kullanır.";
+"NSLocalNetworkUsageDescription" = "WiFiBuddy, bağlantı kararlılığını (gecikme, jitter ve paket kaybı) ölçmek için yerel ağdaki yönlendiricinizi veya DNS sunucunuzu yoklar.";

@@ -1,0 +1,4 @@
+"NSLocationWhenInUseUsageDescription" = "WiFiBuddy ใช้การเข้าถึงตำแหน่งเพื่ออ่านข้อมูลเมทาดาท้า Wi-Fi เช่น SSID, BSSID และรหัสประเทศ เพื่อสร้างคำแนะนำช่องที่เหมาะกับภูมิภาค";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "WiFiBuddy เปิดการเข้าถึงตำแหน่งไว้ตลอดเพื่อให้ข้อมูลเมทาดาท้า Wi-Fi (SSID, BSSID, รหัสประเทศ) พร้อมใช้งานในทุกการสแกนโดยไม่ต้องถามคุณใหม่ทุกครั้งที่เปิดแอป";
+"NSLocationUsageDescription" = "WiFiBuddy ใช้การเข้าถึงตำแหน่งเพื่ออ่านข้อมูลเมทาดาท้า Wi-Fi เช่น SSID, BSSID และรหัสประเทศ สำหรับคำแนะนำช่องที่เหมาะกับภูมิภาค";
+"NSLocalNetworkUsageDescription" = "WiFiBuddy จะตรวจสอบเราเตอร์หรือเซิร์ฟเวอร์ DNS ของคุณในเครือข่ายภายในเพื่อวัดเสถียรภาพของการเชื่อมต่อ (เวลาแฝง จิตเตอร์ และการสูญเสียแพ็กเก็ต)";

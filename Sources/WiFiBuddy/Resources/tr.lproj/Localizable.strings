@@ -1,0 +1,246 @@
+/* App */
+"WiFiBuddy" = "WiFiBuddy";
+
+/* Sidebar */
+"Nearby Wi-Fi" = "Yakındaki Wi-Fi";
+"Discoverable" = "Bulunabilir";
+"Public" = "Herkese Açık";
+"Starred" = "Yıldızlı";
+"Sort" = "Sırala";
+"Change list sorting" = "Liste sıralamasını değiştir";
+"Sort By" = "Sıralama Ölçütü";
+"Recommended" = "Önerilen";
+"Signal Strength" = "Sinyal Gücü";
+"Name (A–Z)" = "Ad (A–Z)";
+"Channel" = "Kanal";
+"Region %@" = "Bölge %@";
+
+/* Network row */
+"Starred network" = "Yıldızlı ağ";
+"Currently connected network" = "Şu an bağlı olunan ağ";
+"Hidden" = "Gizli";
+"Ch %d" = "Kn %d";
+
+/* Signal Map */
+"Signal Map" = "Sinyal Haritası";
+"%d visible networks" = "%d görünür ağ";
+"%d starred" = "%d yıldızlı";
+"All Bands" = "Tüm Bantlar";
+"No Visible Networks" = "Görünür Ağ Yok";
+"Scan again or switch to another frequency filter." = "Yeniden tarayın veya başka bir frekans filtresine geçin.";
+"Signal Map Unavailable" = "Sinyal Haritası Kullanılamıyor";
+"No Supported Channels" = "Desteklenen Kanal Yok";
+"This band isn't available for the current region or this scan didn't return any legal channels to plot." = "Bu bant mevcut bölge için kullanılamıyor ya da bu tarama çizilebilecek yasal kanal döndürmedi.";
+"Hover to preview a network, or click a curve to inspect it." = "Bir ağı önizlemek için üzerine gelin ya da incelemek için bir eğriye tıklayın.";
+"Starred networks use a gold outline, while the selected curve carries the strongest emphasis." = "Yıldızlı ağlar altın renkli bir çerçeve kullanır; seçili eğri en güçlü vurguyu taşır.";
+
+/* Inspector */
+"Select a Wi-Fi Network" = "Bir Wi-Fi Ağı Seçin";
+"Choose a network from the sidebar or click a signal curve to inspect its details." = "Kenar çubuğundan bir ağ seçin ya da ayrıntılarını incelemek için bir sinyal eğrisine tıklayın.";
+"Live Snapshot" = "Canlı Anlık Görüntü";
+"Network Details" = "Ağ Ayrıntıları";
+"Observation" = "Gözlem";
+"Current Link" = "Mevcut Bağlantı";
+"SSID available" = "SSID kullanılabilir";
+"SSID hidden" = "SSID gizli";
+"Starred" = "Yıldızlı";
+"Owner" = "Bağlı";
+"Connected" = "Bağlı";
+"RSSI" = "RSSI";
+"Noise" = "Parazit";
+"SNR" = "SNR";
+"Center" = "Merkez";
+"Width" = "Genişlik";
+"Security" = "Güvenlik";
+"PHY" = "PHY";
+"SSID" = "SSID";
+"MAC / BSSID" = "MAC / BSSID";
+"Band" = "Bant";
+"Center Frequency" = "Merkez Frekansı";
+"Channel Width" = "Kanal Genişliği";
+"PHY Modes" = "PHY Modları";
+"Country Code" = "Ülke Kodu";
+"IBSS" = "IBSS";
+"Yes" = "Evet";
+"No" = "Hayır";
+"Unknown" = "Bilinmiyor";
+"Unavailable" = "Kullanılamıyor";
+"Beacon Interval" = "Beacon Aralığı";
+"Information Elements" = "Bilgi Öğeleri";
+"Interface" = "Arabirim";
+"Transmit Rate" = "İletim Hızı";
+
+/* Empty states */
+"Preparing Wi-Fi Analyzer" = "Wi-Fi Analizörü Hazırlanıyor";
+"WiFiBuddy is warming up the scanner and loading your current environment." = "WiFiBuddy tarayıcıyı hazırlıyor ve mevcut ortamınızı yüklüyor.";
+"Scanning Nearby Networks" = "Yakındaki Ağlar Taranıyor";
+"The analyzer is collecting nearby channels and access points now." = "Analizör şu anda yakındaki kanalları ve erişim noktalarını topluyor.";
+"No Wi-Fi Interface" = "Wi-Fi Arabirimi Yok";
+"WiFiBuddy couldn't find a Wi-Fi interface on this Mac." = "WiFiBuddy bu Mac'te bir Wi-Fi arabirimi bulamadı.";
+"Wi-Fi Is Turned Off" = "Wi-Fi Kapalı";
+"Turn Wi-Fi back on to populate the analyzer and inspector." = "Analizörü ve denetçiyi doldurmak için Wi-Fi'ı yeniden açın.";
+"Scan Failed" = "Tarama Başarısız";
+"Run another scan or move to a location with nearby Wi-Fi activity." = "Başka bir tarama yapın ya da yakında Wi-Fi etkinliği olan bir konuma gidin.";
+
+/* Permission card */
+"Reveal Network Names" = "Ağ Adlarını Göster";
+"Refreshing Network Names" = "Ağ Adları Yenileniyor";
+"Location Access Needed" = "Konum Erişimi Gerekli";
+"Location Services Off" = "Konum Servisleri Kapalı";
+"Allow Access" = "Erişime İzin Ver";
+"Open Settings" = "Ayarları Aç";
+"Refreshing…" = "Yenileniyor…";
+"Applying the new permission to the current scan." = "Yeni izin mevcut taramaya uygulanıyor.";
+"Location access reveals SSID and BSSID." = "Konum erişimi SSID ve BSSID'yi gösterir.";
+"WiFiBuddy rescans automatically after access changes." = "WiFiBuddy erişim değiştikten sonra otomatik olarak yeniden tarar.";
+
+/* Settings */
+"Settings" = "Ayarlar";
+"Preferences" = "Tercihler";
+"Tune scanning cadence and regulatory behavior for WiFiBuddy." = "WiFiBuddy için tarama sıklığını ve yasal uyumluluk davranışını ayarlayın.";
+"Appearance" = "Görünüm";
+"Theme" = "Tema";
+"Follow System" = "Sistemi İzle";
+"Light" = "Açık";
+"Dark" = "Koyu";
+"Scanning" = "Tarama";
+"Scan Interval" = "Tarama Aralığı";
+"How often WiFiBuddy re-scans nearby access points." = "WiFiBuddy'nin yakındaki erişim noktalarını ne sıklıkta yeniden tarayacağı.";
+"%d sec" = "%d sn";
+"Include Hidden Networks" = "Gizli Ağları Dahil Et";
+"Show networks that don't broadcast an SSID." = "SSID yayınlamayan ağları göster.";
+"Region & Compliance" = "Bölge ve Uyumluluk";
+"Region Override" = "Bölgeyi Geçersiz Kıl";
+"Automatic" = "Otomatik";
+"Use Automatic unless you need to simulate another regulatory domain. WiFiBuddy still intersects the selected policy with this Mac's supported channels." = "Başka bir düzenleyici bölgeyi simüle etmeniz gerekmedikçe Otomatik'i kullanın. WiFiBuddy seçilen politikayı yine de bu Mac'in desteklediği kanallarla kesiştirir.";
+"Done" = "Bitti";
+
+/* Toolbar */
+"Run a new Wi-Fi scan now" = "Şimdi yeni bir Wi-Fi taraması yap";
+"Open WiFiBuddy settings" = "WiFiBuddy ayarlarını aç";
+
+/* Language card */
+"Language" = "Dil";
+"Display Language" = "Görüntüleme Dili";
+"Changes take effect the next time WiFiBuddy launches." = "Değişiklikler WiFiBuddy bir sonraki açıldığında geçerli olur.";
+"System Default" = "Sistem Varsayılanı";
+"English" = "İngilizce";
+
+/* Additional UI */
+"Copy SSID" = "SSID'yi Kopyala";
+"Copy BSSID" = "BSSID'yi Kopyala";
+"Remove Star" = "Yıldızı Kaldır";
+"Star Network" = "Ağı Yıldızla";
+"Listening for networks…" = "Ağlar dinleniyor…";
+"%d visible" = "%d görünür";
+"Nearby metadata is updating now." = "Yakındaki ağların üst verileri şu anda güncelleniyor.";
+"Signal levels still work before names are available." = "Sinyal düzeyleri, adlar kullanılabilir olmadan önce de çalışır.";
+"Nearby networks will appear here after the next scan." = "Yakındaki ağlar bir sonraki taramadan sonra burada görünecek.";
+"This scan still exposes signal levels even when names stay hidden." = "Bu tarama, adlar gizli kalsa bile sinyal düzeylerini gösterir.";
+"Preparing Network Detail" = "Ağ Ayrıntısı Hazırlanıyor";
+"Waiting for the first scan to finish — details will appear as soon as a network is picked up." = "İlk taramanın bitmesi bekleniyor — bir ağ algılanır algılanmaz ayrıntılar görünecek.";
+"The signal map becomes available once WiFiBuddy can access a Wi-Fi interface." = "WiFiBuddy bir Wi-Fi arabirimine erişebildiğinde sinyal haritası kullanılabilir olur.";
+"Wi-Fi Is Off" = "Wi-Fi Kapalı";
+"Turn Wi-Fi on to populate the channel graph." = "Kanal grafiğini doldurmak için Wi-Fi'ı açın.";
+"Wi-Fi signal map" = "Wi-Fi sinyal haritası";
+"Hover or click a curve to inspect a network" = "Bir ağı incelemek için bir eğrinin üzerine gelin ya da tıklayın";
+"Preparing scan…" = "Tarama hazırlanıyor…";
+"Scanning nearby networks…" = "Yakındaki ağlar taranıyor…";
+"No Wi-Fi interface" = "Wi-Fi arabirimi yok";
+"Wi-Fi is off" = "Wi-Fi kapalı";
+"Scan failed" = "Tarama başarısız";
+"No networks in range" = "Kapsama alanında ağ yok";
+"Just now" = "Az önce";
+"The Wi-Fi scan couldn't complete. Try again in a moment." = "Wi-Fi taraması tamamlanamadı. Birazdan yeniden deneyin.";
+"%.1f Mbps" = "%.1f Mbps";
+"%.1f ms" = "%.1f ms";
+"%d dBm" = "%d dBm";
+"Open" = "Açık";
+"WEP" = "WEP";
+"WPA" = "WPA";
+"WPA2" = "WPA2";
+"WPA3" = "WPA3";
+"Mixed" = "Karma";
+"OWE" = "OWE";
+"Enterprise" = "Kurumsal";
+
+/* Region and shared values */
+"Hidden Network" = "Gizli Ağ";
+"N/A" = "Yok";
+"Scanning…" = "Taranıyor…";
+"Global Conservative Default" = "Küresel Muhafazakâr Varsayılan";
+"United States" = "Amerika Birleşik Devletleri";
+"Canada" = "Kanada";
+"European Union (ETSI)" = "Avrupa Birliği (ETSI)";
+"United Kingdom" = "Birleşik Krallık";
+"Germany" = "Almanya";
+"France" = "Fransa";
+"Japan" = "Japonya";
+"South Korea" = "Güney Kore";
+"China Mainland" = "Anakara Çin";
+"Hong Kong SAR" = "Hong Kong ÖİB";
+"Taiwan" = "Tayvan";
+"Singapore" = "Singapur";
+"India" = "Hindistan";
+"Australia" = "Avustralya";
+"New Zealand" = "Yeni Zelanda";
+"Brazil" = "Brezilya";
+"Mexico" = "Meksika";
+
+/* Inspector additions */
+"Quality" = "Kalite";
+"Excellent" = "Mükemmel";
+"Good" = "İyi";
+"Fair" = "Orta";
+"Weak" = "Zayıf";
+"Interface MAC" = "Arabirim MAC'i";
+"First Seen" = "İlk Görülme";
+"Last Seen" = "Son Görülme";
+"Scan Hits" = "Tarama Eşleşmeleri";
+"Channel Utilization" = "Kanal Kullanımı";
+"Associated Clients" = "Bağlı İstemciler";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "Wi-Fi taraması zaman aşımına uğradı. Bir sonraki tarama otomatik olarak yeniden deneyecek.";
+
+/* Signal history and security hints */
+"Signal History" = "Sinyal Geçmişi";
+"Samples" = "Örnekler";
+"Range" = "Aralık";
+"Same-Channel Networks" = "Aynı Kanaldaki Ağlar";
+"This network is open — traffic is not encrypted." = "Bu ağ açık — trafik şifrelenmiyor.";
+"WEP is outdated and insecure." = "WEP güncelliğini yitirmiş ve güvensizdir.";
+"Signal history chart" = "Sinyal geçmişi grafiği";
+
+/* Network interfaces */
+"IPv4 Address" = "IPv4 Adresi";
+"IPv6 Address" = "IPv6 Adresi";
+"Subnet Mask" = "Alt Ağ Maskesi";
+"Router" = "Yönlendirici";
+"DHCP Server" = "DHCP Sunucusu";
+"DNS Servers" = "DNS Sunucuları";
+"Choose which Wi-Fi interface to scan" = "Taranacak Wi-Fi arayüzünü seçin";
+
+/* Stability test */
+"Stability Test" = "Kararlılık testi";
+"Open a window to probe this connection's stability" = "Bu bağlantının kararlılığını test etmek için bir pencere aç";
+"Running" = "Çalışıyor";
+"Stopped" = "Durduruldu";
+"Target" = "Hedef";
+"Gateway" = "Ağ geçidi";
+"DNS Server" = "DNS sunucusu";
+"Custom" = "Özel";
+"Host or IP address" = "Ana bilgisayar veya IP adresi";
+"Packet Loss" = "Paket kaybı";
+"Avg Latency" = "Ort. gecikme";
+"Min" = "Min";
+"Max" = "Maks";
+"Jitter" = "Jitter";
+"Latency History" = "Gecikme geçmişi";
+"Sent" = "Gönderilen";
+"Received" = "Alınan";
+"Elapsed" = "Geçen";
+"Start Test" = "Testi başlat";
+"Stop Test" = "Testi durdur";
+"Timeout" = "Zaman aşımı";
+"Could not resolve the target host." = "Hedef ana bilgisayar çözümlenemedi.";

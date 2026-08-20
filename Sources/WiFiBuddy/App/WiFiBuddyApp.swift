@@ -11,6 +11,7 @@ struct WiFiBuddyApp: App {
     @State private var favoritesService = FavoritesService()
     @State private var regionPolicyService = RegionPolicyService()
     @State private var wifiScanService = WiFiScanService()
+    @State private var stabilityCoordinator = StabilityTestCoordinator()
     @State private var didBootstrap = false
 
     var body: some Scene {
@@ -22,7 +23,8 @@ struct WiFiBuddyApp: App {
                     permissionService: permissionService,
                     favoritesService: favoritesService,
                     regionPolicyService: regionPolicyService,
-                    wifiScanService: wifiScanService
+                    wifiScanService: wifiScanService,
+                    stabilityCoordinator: stabilityCoordinator
                 )
                 .preferredColorScheme(settings.appearanceMode.colorScheme)
                 .task {
@@ -59,6 +61,23 @@ struct WiFiBuddyApp: App {
         }
         .defaultSize(width: 1280, height: 780)
         .windowToolbarStyle(.unified(showsTitle: true))
+
+        Window("Stability Test", id: "stability-test") {
+            StabilityTestView()
+                .withWiFiBuddyDependencies(
+                    navigation: navigation,
+                    settings: settings,
+                    permissionService: permissionService,
+                    favoritesService: favoritesService,
+                    regionPolicyService: regionPolicyService,
+                    wifiScanService: wifiScanService,
+                    stabilityCoordinator: stabilityCoordinator
+                )
+                .preferredColorScheme(settings.appearanceMode.colorScheme)
+        }
+        .defaultSize(width: 600, height: 468)
+        .windowResizability(.contentSize)
+        .windowStyle(.hiddenTitleBar)
     }
 
     private func bootstrap() async {

@@ -1,0 +1,246 @@
+/* App */
+"WiFiBuddy" = "WiFiBuddy";
+
+/* Sidebar */
+"Nearby Wi-Fi" = "Wi-Fi in de buurt";
+"Discoverable" = "Vindbaar";
+"Public" = "Openbaar";
+"Starred" = "Favorieten";
+"Sort" = "Sorteer";
+"Change list sorting" = "Wijzig lijstsortering";
+"Sort By" = "Sorteer op";
+"Recommended" = "Aanbevolen";
+"Signal Strength" = "Signaalsterkte";
+"Name (A–Z)" = "Naam (A–Z)";
+"Channel" = "Kanaal";
+"Region %@" = "Regio %@";
+
+/* Network row */
+"Starred network" = "Favoriet netwerk";
+"Currently connected network" = "Momenteel verbonden netwerk";
+"Hidden" = "Verborgen";
+"Ch %d" = "Kanaal %d";
+
+/* Signal Map */
+"Signal Map" = "Signaalkaart";
+"%d visible networks" = "%d zichtbare netwerken";
+"%d starred" = "%d favorieten";
+"All Bands" = "Alle banden";
+"No Visible Networks" = "Geen zichtbare netwerken";
+"Scan again or switch to another frequency filter." = "Scan opnieuw of kies een ander frequentiefilter.";
+"Signal Map Unavailable" = "Signaalkaart niet beschikbaar";
+"No Supported Channels" = "Geen ondersteunde kanalen";
+"This band isn't available for the current region or this scan didn't return any legal channels to plot." = "Deze band is niet beschikbaar voor de huidige regio of deze scan leverde geen toegestane kanalen op om weer te geven.";
+"Hover to preview a network, or click a curve to inspect it." = "Beweeg de aanwijzer over een netwerk voor een voorvertoning of klik op een curve om het te bekijken.";
+"Starred networks use a gold outline, while the selected curve carries the strongest emphasis." = "Favoriete netwerken hebben een gouden omtrek, terwijl de geselecteerde curve het sterkst wordt benadrukt.";
+
+/* Inspector */
+"Select a Wi-Fi Network" = "Kies een Wi-Fi-netwerk";
+"Choose a network from the sidebar or click a signal curve to inspect its details." = "Kies een netwerk in de zijbalk of klik op een signaalcurve om de details te bekijken.";
+"Live Snapshot" = "Live-momentopname";
+"Network Details" = "Netwerkdetails";
+"Observation" = "Observatie";
+"Current Link" = "Huidige verbinding";
+"SSID available" = "SSID beschikbaar";
+"SSID hidden" = "SSID verborgen";
+"Starred" = "Favoriet";
+"Owner" = "Verbonden";
+"Connected" = "Verbonden";
+"RSSI" = "RSSI";
+"Noise" = "Ruis";
+"SNR" = "SNR";
+"Center" = "Midden";
+"Width" = "Breedte";
+"Security" = "Beveiliging";
+"PHY" = "PHY";
+"SSID" = "SSID";
+"MAC / BSSID" = "MAC / BSSID";
+"Band" = "Band";
+"Center Frequency" = "Middenfrequentie";
+"Channel Width" = "Kanaalbreedte";
+"PHY Modes" = "PHY-modi";
+"Country Code" = "Landcode";
+"IBSS" = "IBSS";
+"Yes" = "Ja";
+"No" = "Nee";
+"Unknown" = "Onbekend";
+"Unavailable" = "Niet beschikbaar";
+"Beacon Interval" = "Beacon-interval";
+"Information Elements" = "Informatie-elementen";
+"Interface" = "Interface";
+"Transmit Rate" = "Verzendsnelheid";
+
+/* Empty states */
+"Preparing Wi-Fi Analyzer" = "Wi-Fi-analyzer wordt voorbereid";
+"WiFiBuddy is warming up the scanner and loading your current environment." = "WiFiBuddy start de scanner op en laadt je huidige omgeving.";
+"Scanning Nearby Networks" = "Netwerken in de buurt worden gescand";
+"The analyzer is collecting nearby channels and access points now." = "De analyzer verzamelt nu kanalen en toegangspunten in de buurt.";
+"No Wi-Fi Interface" = "Geen Wi-Fi-interface";
+"WiFiBuddy couldn't find a Wi-Fi interface on this Mac." = "WiFiBuddy kon geen Wi-Fi-interface op deze Mac vinden.";
+"Wi-Fi Is Turned Off" = "Wi-Fi is uitgeschakeld";
+"Turn Wi-Fi back on to populate the analyzer and inspector." = "Schakel Wi-Fi weer in om de analyzer en het infovenster te vullen.";
+"Scan Failed" = "Scan mislukt";
+"Run another scan or move to a location with nearby Wi-Fi activity." = "Voer een nieuwe scan uit of ga naar een locatie met Wi-Fi-activiteit in de buurt.";
+
+/* Permission card */
+"Reveal Network Names" = "Toon netwerknamen";
+"Refreshing Network Names" = "Netwerknamen worden bijgewerkt";
+"Location Access Needed" = "Locatietoegang vereist";
+"Location Services Off" = "Locatievoorzieningen uit";
+"Allow Access" = "Sta toegang toe";
+"Open Settings" = "Open Instellingen";
+"Refreshing…" = "Bijwerken…";
+"Applying the new permission to the current scan." = "De nieuwe toestemming wordt toegepast op de huidige scan.";
+"Location access reveals SSID and BSSID." = "Met locatietoegang worden SSID en BSSID zichtbaar.";
+"WiFiBuddy rescans automatically after access changes." = "WiFiBuddy scant automatisch opnieuw nadat de toegang is gewijzigd.";
+
+/* Settings */
+"Settings" = "Instellingen";
+"Preferences" = "Voorkeuren";
+"Tune scanning cadence and regulatory behavior for WiFiBuddy." = "Pas de scanfrequentie en het regelgevingsgedrag van WiFiBuddy aan.";
+"Appearance" = "Weergave";
+"Theme" = "Thema";
+"Follow System" = "Volg systeem";
+"Light" = "Licht";
+"Dark" = "Donker";
+"Scanning" = "Scannen";
+"Scan Interval" = "Scaninterval";
+"How often WiFiBuddy re-scans nearby access points." = "Hoe vaak WiFiBuddy toegangspunten in de buurt opnieuw scant.";
+"%d sec" = "%d sec";
+"Include Hidden Networks" = "Neem verborgen netwerken op";
+"Show networks that don't broadcast an SSID." = "Toon netwerken die geen SSID uitzenden.";
+"Region & Compliance" = "Regio en naleving";
+"Region Override" = "Regio overschrijven";
+"Automatic" = "Automatisch";
+"Use Automatic unless you need to simulate another regulatory domain. WiFiBuddy still intersects the selected policy with this Mac's supported channels." = "Gebruik 'Automatisch', tenzij je een ander regelgevingsdomein wilt simuleren. WiFiBuddy combineert het geselecteerde beleid nog steeds met de kanalen die deze Mac ondersteunt.";
+"Done" = "Gereed";
+
+/* Toolbar */
+"Run a new Wi-Fi scan now" = "Voer nu een nieuwe Wi-Fi-scan uit";
+"Open WiFiBuddy settings" = "Open WiFiBuddy-instellingen";
+
+/* Language card */
+"Language" = "Taal";
+"Display Language" = "Weergavetaal";
+"Changes take effect the next time WiFiBuddy launches." = "Wijzigingen worden van kracht zodra WiFiBuddy opnieuw wordt geopend.";
+"System Default" = "Systeemstandaard";
+"English" = "Engels";
+
+/* Additional UI */
+"Copy SSID" = "Kopieer SSID";
+"Copy BSSID" = "Kopieer BSSID";
+"Remove Star" = "Verwijder ster";
+"Star Network" = "Markeer netwerk met ster";
+"Listening for networks…" = "Er wordt geluisterd naar netwerken…";
+"%d visible" = "%d zichtbaar";
+"Nearby metadata is updating now." = "Metadata in de buurt worden nu bijgewerkt.";
+"Signal levels still work before names are available." = "Signaalniveaus werken ook voordat namen beschikbaar zijn.";
+"Nearby networks will appear here after the next scan." = "Netwerken in de buurt verschijnen hier na de volgende scan.";
+"This scan still exposes signal levels even when names stay hidden." = "Deze scan toont signaalniveaus ook als namen verborgen blijven.";
+"Preparing Network Detail" = "Netwerkdetails worden voorbereid";
+"Waiting for the first scan to finish — details will appear as soon as a network is picked up." = "Wachten tot de eerste scan klaar is — details verschijnen zodra een netwerk is gedetecteerd.";
+"The signal map becomes available once WiFiBuddy can access a Wi-Fi interface." = "De signaalkaart wordt beschikbaar zodra WiFiBuddy toegang heeft tot een Wi-Fi-interface.";
+"Wi-Fi Is Off" = "Wi-Fi is uitgeschakeld";
+"Turn Wi-Fi on to populate the channel graph." = "Schakel Wi-Fi in om het kanaaldiagram te vullen.";
+"Wi-Fi signal map" = "Wi-Fi-signaalkaart";
+"Hover or click a curve to inspect a network" = "Beweeg over of klik op een curve om een netwerk te bekijken";
+"Preparing scan…" = "Scan wordt voorbereid…";
+"Scanning nearby networks…" = "Netwerken in de buurt worden gescand…";
+"No Wi-Fi interface" = "Geen Wi-Fi-interface";
+"Wi-Fi is off" = "Wi-Fi is uit";
+"Scan failed" = "Scan mislukt";
+"No networks in range" = "Geen netwerken in bereik";
+"Just now" = "Zojuist";
+"The Wi-Fi scan couldn't complete. Try again in a moment." = "De Wi-Fi-scan kon niet worden voltooid. Probeer het zo meteen opnieuw.";
+"%.1f Mbps" = "%.1f Mbps";
+"%.1f ms" = "%.1f ms";
+"%d dBm" = "%d dBm";
+"Open" = "Open";
+"WEP" = "WEP";
+"WPA" = "WPA";
+"WPA2" = "WPA2";
+"WPA3" = "WPA3";
+"Mixed" = "Gemengd";
+"OWE" = "OWE";
+"Enterprise" = "Enterprise";
+
+/* Region and shared values */
+"Hidden Network" = "Verborgen netwerk";
+"N/A" = "N.v.t.";
+"Scanning…" = "Scannen…";
+"Global Conservative Default" = "Globale conservatieve standaard";
+"United States" = "Verenigde Staten";
+"Canada" = "Canada";
+"European Union (ETSI)" = "Europese Unie (ETSI)";
+"United Kingdom" = "Verenigd Koninkrijk";
+"Germany" = "Duitsland";
+"France" = "Frankrijk";
+"Japan" = "Japan";
+"South Korea" = "Zuid-Korea";
+"China Mainland" = "Vasteland van China";
+"Hong Kong SAR" = "Hongkong SAR";
+"Taiwan" = "Taiwan";
+"Singapore" = "Singapore";
+"India" = "India";
+"Australia" = "Australië";
+"New Zealand" = "Nieuw-Zeeland";
+"Brazil" = "Brazilië";
+"Mexico" = "Mexico";
+
+/* Inspector additions */
+"Quality" = "Kwaliteit";
+"Excellent" = "Uitstekend";
+"Good" = "Goed";
+"Fair" = "Redelijk";
+"Weak" = "Zwak";
+"Interface MAC" = "Interface-MAC";
+"First Seen" = "Eerst gezien";
+"Last Seen" = "Laatst gezien";
+"Scan Hits" = "Scantreffers";
+"Channel Utilization" = "Kanaalbenutting";
+"Associated Clients" = "Gekoppelde clients";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "De Wi-Fi-scan is verlopen. De volgende ronde probeert het automatisch opnieuw.";
+
+/* Signal history and security hints */
+"Signal History" = "Signaalgeschiedenis";
+"Samples" = "Samples";
+"Range" = "Bereik";
+"Same-Channel Networks" = "Netwerken op hetzelfde kanaal";
+"This network is open — traffic is not encrypted." = "Dit netwerk is open — verkeer wordt niet versleuteld.";
+"WEP is outdated and insecure." = "WEP is verouderd en onveilig.";
+"Signal history chart" = "Grafiek met signaalgeschiedenis";
+
+/* Network interfaces */
+"IPv4 Address" = "IPv4-adres";
+"IPv6 Address" = "IPv6-adres";
+"Subnet Mask" = "Subnetmasker";
+"Router" = "Router";
+"DHCP Server" = "DHCP-server";
+"DNS Servers" = "DNS-servers";
+"Choose which Wi-Fi interface to scan" = "Kies welke Wi-Fi-interface gescand moet worden";
+
+/* Stability test */
+"Stability Test" = "Stabiliteitstest";
+"Open a window to probe this connection's stability" = "Open een venster om de stabiliteit van deze verbinding te testen";
+"Running" = "Actief";
+"Stopped" = "Gestopt";
+"Target" = "Doel";
+"Gateway" = "Gateway";
+"DNS Server" = "DNS-server";
+"Custom" = "Aangepast";
+"Host or IP address" = "Host of IP-adres";
+"Packet Loss" = "Pakketverlies";
+"Avg Latency" = "Gem. latentie";
+"Min" = "Min";
+"Max" = "Max";
+"Jitter" = "Jitter";
+"Latency History" = "Latentiegeschiedenis";
+"Sent" = "Verzonden";
+"Received" = "Ontvangen";
+"Elapsed" = "Verstreken";
+"Start Test" = "Test starten";
+"Stop Test" = "Test stoppen";
+"Timeout" = "Time-out";
+"Could not resolve the target host." = "Kan de doelhost niet omzetten.";

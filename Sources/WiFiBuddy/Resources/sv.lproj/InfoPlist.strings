@@ -1,0 +1,4 @@
+"NSLocationWhenInUseUsageDescription" = "WiFiBuddy använder platsåtkomst för att läsa Wi-Fi-metadata som SSID, BSSID och landskod samt för att generera regionanpassade kanalrekommendationer.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "WiFiBuddy håller platsåtkomst alltid aktiverad så att Wi-Fi-metadata (SSID, BSSID, landskod) förblir tillgängliga mellan sökningar utan att du tillfrågas på nytt vid varje start.";
+"NSLocationUsageDescription" = "WiFiBuddy använder platsåtkomst för att läsa Wi-Fi-metadata som SSID, BSSID och landskod för regionanpassade kanalrekommendationer.";
+"NSLocalNetworkUsageDescription" = "WiFiBuddy testar din router eller DNS-server på det lokala nätverket för att mäta anslutningens stabilitet (latens, jitter och paketförlust).";

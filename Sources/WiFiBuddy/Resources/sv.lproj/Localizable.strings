@@ -1,0 +1,246 @@
+/* App */
+"WiFiBuddy" = "WiFiBuddy";
+
+/* Sidebar */
+"Nearby Wi-Fi" = "Wi-Fi i närheten";
+"Discoverable" = "Hittade";
+"Public" = "Offentliga";
+"Starred" = "Favoriter";
+"Sort" = "Sortera";
+"Change list sorting" = "Ändra listsortering";
+"Sort By" = "Sortera efter";
+"Recommended" = "Rekommenderad";
+"Signal Strength" = "Signalstyrka";
+"Name (A–Z)" = "Namn (A–Ö)";
+"Channel" = "Kanal";
+"Region %@" = "Region %@";
+
+/* Network row */
+"Starred network" = "Favoritnätverk";
+"Currently connected network" = "Aktuellt anslutet nätverk";
+"Hidden" = "Dolt";
+"Ch %d" = "Kanal %d";
+
+/* Signal Map */
+"Signal Map" = "Signalkarta";
+"%d visible networks" = "%d synliga nätverk";
+"%d starred" = "%d favoriter";
+"All Bands" = "Alla band";
+"No Visible Networks" = "Inga synliga nätverk";
+"Scan again or switch to another frequency filter." = "Sök igen eller byt till ett annat frekvensfilter.";
+"Signal Map Unavailable" = "Signalkartan är inte tillgänglig";
+"No Supported Channels" = "Inga kanaler som stöds";
+"This band isn't available for the current region or this scan didn't return any legal channels to plot." = "Det här bandet är inte tillgängligt i den aktuella regionen, eller så returnerade sökningen inga tillåtna kanaler att visa.";
+"Hover to preview a network, or click a curve to inspect it." = "Håll pekaren över ett nätverk för att förhandsvisa det, eller klicka på en kurva för att granska det.";
+"Starred networks use a gold outline, while the selected curve carries the strongest emphasis." = "Favoritnätverk har en guldkant, medan den valda kurvan markeras starkast.";
+
+/* Inspector */
+"Select a Wi-Fi Network" = "Välj ett Wi-Fi-nätverk";
+"Choose a network from the sidebar or click a signal curve to inspect its details." = "Välj ett nätverk i sidofältet eller klicka på en signalkurva för att granska dess detaljer.";
+"Live Snapshot" = "Liveögonblicksbild";
+"Network Details" = "Nätverksdetaljer";
+"Observation" = "Observation";
+"Current Link" = "Aktuell länk";
+"SSID available" = "SSID tillgängligt";
+"SSID hidden" = "SSID dolt";
+"Starred" = "Favorit";
+"Owner" = "Ansluten";
+"Connected" = "Ansluten";
+"RSSI" = "RSSI";
+"Noise" = "Brus";
+"SNR" = "SNR";
+"Center" = "Mitten";
+"Width" = "Bredd";
+"Security" = "Säkerhet";
+"PHY" = "PHY";
+"SSID" = "SSID";
+"MAC / BSSID" = "MAC / BSSID";
+"Band" = "Band";
+"Center Frequency" = "Mittfrekvens";
+"Channel Width" = "Kanalbredd";
+"PHY Modes" = "PHY-lägen";
+"Country Code" = "Landskod";
+"IBSS" = "IBSS";
+"Yes" = "Ja";
+"No" = "Nej";
+"Unknown" = "Okänt";
+"Unavailable" = "Inte tillgängligt";
+"Beacon Interval" = "Beacon-intervall";
+"Information Elements" = "Informationselement";
+"Interface" = "Gränssnitt";
+"Transmit Rate" = "Överföringshastighet";
+
+/* Empty states */
+"Preparing Wi-Fi Analyzer" = "Förbereder Wi-Fi-analys";
+"WiFiBuddy is warming up the scanner and loading your current environment." = "WiFiBuddy startar skannern och läser in din aktuella miljö.";
+"Scanning Nearby Networks" = "Söker efter nätverk i närheten";
+"The analyzer is collecting nearby channels and access points now." = "Analysatorn samlar in närliggande kanaler och åtkomstpunkter.";
+"No Wi-Fi Interface" = "Inget Wi-Fi-gränssnitt";
+"WiFiBuddy couldn't find a Wi-Fi interface on this Mac." = "WiFiBuddy kunde inte hitta något Wi-Fi-gränssnitt på den här Mac-datorn.";
+"Wi-Fi Is Turned Off" = "Wi-Fi är avstängt";
+"Turn Wi-Fi back on to populate the analyzer and inspector." = "Slå på Wi-Fi igen för att fylla analysatorn och granskaren.";
+"Scan Failed" = "Sökningen misslyckades";
+"Run another scan or move to a location with nearby Wi-Fi activity." = "Gör en ny sökning eller flytta till en plats med Wi-Fi-aktivitet i närheten.";
+
+/* Permission card */
+"Reveal Network Names" = "Visa nätverksnamn";
+"Refreshing Network Names" = "Uppdaterar nätverksnamn";
+"Location Access Needed" = "Platsåtkomst krävs";
+"Location Services Off" = "Platstjänster är avstängda";
+"Allow Access" = "Tillåt åtkomst";
+"Open Settings" = "Öppna inställningar";
+"Refreshing…" = "Uppdaterar…";
+"Applying the new permission to the current scan." = "Den nya behörigheten tillämpas på den aktuella sökningen.";
+"Location access reveals SSID and BSSID." = "Platsåtkomst visar SSID och BSSID.";
+"WiFiBuddy rescans automatically after access changes." = "WiFiBuddy söker automatiskt igen efter ändrad åtkomst.";
+
+/* Settings */
+"Settings" = "Inställningar";
+"Preferences" = "Inställningar";
+"Tune scanning cadence and regulatory behavior for WiFiBuddy." = "Justera sökningsintervall och regelverksbeteende för WiFiBuddy.";
+"Appearance" = "Utseende";
+"Theme" = "Tema";
+"Follow System" = "Följ systemet";
+"Light" = "Ljust";
+"Dark" = "Mörkt";
+"Scanning" = "Sökning";
+"Scan Interval" = "Sökningsintervall";
+"How often WiFiBuddy re-scans nearby access points." = "Hur ofta WiFiBuddy söker efter närliggande åtkomstpunkter igen.";
+"%d sec" = "%d s";
+"Include Hidden Networks" = "Inkludera dolda nätverk";
+"Show networks that don't broadcast an SSID." = "Visa nätverk som inte sänder ett SSID.";
+"Region & Compliance" = "Region och regelefterlevnad";
+"Region Override" = "Åsidosätt region";
+"Automatic" = "Automatiskt";
+"Use Automatic unless you need to simulate another regulatory domain. WiFiBuddy still intersects the selected policy with this Mac's supported channels." = "Använd Automatiskt om du inte behöver simulera en annan regelverksdomän. WiFiBuddy kombinerar fortfarande den valda policyn med de kanaler som stöds av den här Mac-datorn.";
+"Done" = "Klar";
+
+/* Toolbar */
+"Run a new Wi-Fi scan now" = "Kör en ny Wi-Fi-sökning nu";
+"Open WiFiBuddy settings" = "Öppna WiFiBuddy-inställningar";
+
+/* Language card */
+"Language" = "Språk";
+"Display Language" = "Visningsspråk";
+"Changes take effect the next time WiFiBuddy launches." = "Ändringarna börjar gälla nästa gång WiFiBuddy startas.";
+"System Default" = "Systemstandard";
+"English" = "Engelska";
+
+/* Additional UI */
+"Copy SSID" = "Kopiera SSID";
+"Copy BSSID" = "Kopiera BSSID";
+"Remove Star" = "Ta bort favoritmarkering";
+"Star Network" = "Markera nätverk som favorit";
+"Listening for networks…" = "Lyssnar efter nätverk…";
+"%d visible" = "%d synliga";
+"Nearby metadata is updating now." = "Metadata för nätverk i närheten uppdateras nu.";
+"Signal levels still work before names are available." = "Signalnivåerna fungerar även innan namnen är tillgängliga.";
+"Nearby networks will appear here after the next scan." = "Närliggande nätverk visas här efter nästa sökning.";
+"This scan still exposes signal levels even when names stay hidden." = "Den här sökningen visar signalnivåer även när namnen förblir dolda.";
+"Preparing Network Detail" = "Förbereder nätverksdetaljer";
+"Waiting for the first scan to finish — details will appear as soon as a network is picked up." = "Väntar på att den första sökningen ska slutföras — detaljer visas så snart ett nätverk hittas.";
+"The signal map becomes available once WiFiBuddy can access a Wi-Fi interface." = "Signalkartan blir tillgänglig när WiFiBuddy kan komma åt ett Wi-Fi-gränssnitt.";
+"Wi-Fi Is Off" = "Wi-Fi är av";
+"Turn Wi-Fi on to populate the channel graph." = "Slå på Wi-Fi för att fylla kanaldiagrammet.";
+"Wi-Fi signal map" = "Wi-Fi-signalkarta";
+"Hover or click a curve to inspect a network" = "Håll pekaren över eller klicka på en kurva för att granska ett nätverk";
+"Preparing scan…" = "Förbereder sökning…";
+"Scanning nearby networks…" = "Söker efter nätverk i närheten…";
+"No Wi-Fi interface" = "Inget Wi-Fi-gränssnitt";
+"Wi-Fi is off" = "Wi-Fi är av";
+"Scan failed" = "Sökningen misslyckades";
+"No networks in range" = "Inga nätverk inom räckhåll";
+"Just now" = "Alldeles nyss";
+"The Wi-Fi scan couldn't complete. Try again in a moment." = "Wi-Fi-sökningen kunde inte slutföras. Försök igen om en stund.";
+"%.1f Mbps" = "%.1f Mbit/s";
+"%.1f ms" = "%.1f ms";
+"%d dBm" = "%d dBm";
+"Open" = "Öppet";
+"WEP" = "WEP";
+"WPA" = "WPA";
+"WPA2" = "WPA2";
+"WPA3" = "WPA3";
+"Mixed" = "Blandat";
+"OWE" = "OWE";
+"Enterprise" = "Enterprise";
+
+/* Region and shared values */
+"Hidden Network" = "Dolt nätverk";
+"N/A" = "Saknas";
+"Scanning…" = "Söker…";
+"Global Conservative Default" = "Global konservativ standard";
+"United States" = "USA";
+"Canada" = "Kanada";
+"European Union (ETSI)" = "Europeiska unionen (ETSI)";
+"United Kingdom" = "Storbritannien";
+"Germany" = "Tyskland";
+"France" = "Frankrike";
+"Japan" = "Japan";
+"South Korea" = "Sydkorea";
+"China Mainland" = "Fastlandskina";
+"Hong Kong SAR" = "Hongkong (SAR)";
+"Taiwan" = "Taiwan";
+"Singapore" = "Singapore";
+"India" = "Indien";
+"Australia" = "Australien";
+"New Zealand" = "Nya Zeeland";
+"Brazil" = "Brasilien";
+"Mexico" = "Mexiko";
+
+/* Inspector additions */
+"Quality" = "Kvalitet";
+"Excellent" = "Utmärkt";
+"Good" = "Bra";
+"Fair" = "Godtagbar";
+"Weak" = "Svag";
+"Interface MAC" = "Gränssnitts-MAC";
+"First Seen" = "Först sedd";
+"Last Seen" = "Senast sedd";
+"Scan Hits" = "Sökträffar";
+"Channel Utilization" = "Kanalutnyttjande";
+"Associated Clients" = "Anslutna klienter";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "Wi-Fi-sökningen tog för lång tid. Nästa sökning försöker automatiskt igen.";
+
+/* Signal history and security hints */
+"Signal History" = "Signalhistorik";
+"Samples" = "Mätvärden";
+"Range" = "Intervall";
+"Same-Channel Networks" = "Nätverk på samma kanal";
+"This network is open — traffic is not encrypted." = "Det här nätverket är öppet — trafiken är inte krypterad.";
+"WEP is outdated and insecure." = "WEP är föråldrat och osäkert.";
+"Signal history chart" = "Signalhistorikdiagram";
+
+/* Network interfaces */
+"IPv4 Address" = "IPv4-adress";
+"IPv6 Address" = "IPv6-adress";
+"Subnet Mask" = "Nätmask";
+"Router" = "Router";
+"DHCP Server" = "DHCP-server";
+"DNS Servers" = "DNS-servrar";
+"Choose which Wi-Fi interface to scan" = "Välj vilket Wi-Fi-gränssnitt som ska skannas";
+
+/* Stability test */
+"Stability Test" = "Stabilitetstest";
+"Open a window to probe this connection's stability" = "Öppna ett fönster för att testa anslutningens stabilitet";
+"Running" = "Körs";
+"Stopped" = "Stoppad";
+"Target" = "Mål";
+"Gateway" = "Gateway";
+"DNS Server" = "DNS-server";
+"Custom" = "Anpassad";
+"Host or IP address" = "Värd eller IP-adress";
+"Packet Loss" = "Paketförlust";
+"Avg Latency" = "Genomsn. latens";
+"Min" = "Min";
+"Max" = "Max";
+"Jitter" = "Jitter";
+"Latency History" = "Latenshistorik";
+"Sent" = "Skickade";
+"Received" = "Mottagna";
+"Elapsed" = "Förflutet";
+"Start Test" = "Starta test";
+"Stop Test" = "Stoppa test";
+"Timeout" = "Timeout";
+"Could not resolve the target host." = "Kunde inte slå upp målvärden.";

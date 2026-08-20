@@ -3,8 +3,8 @@
 
 /* Sidebar */
 "Nearby Wi-Fi" = "Wi-Fi à proximité";
-"Visible" = "Visibles";
-"Named" = "Nommés";
+"Discoverable" = "Détectables";
+"Public" = "Publiques";
 "Starred" = "Favoris";
 "Sort" = "Trier";
 "Change list sorting" = "Modifier le tri de la liste";
@@ -44,7 +44,8 @@
 "SSID available" = "SSID disponible";
 "SSID hidden" = "SSID masqué";
 "Starred" = "Favori";
-"Owner" = "Propriétaire";
+"Owner" = "Connecté";
+"Connected" = "Connecté";
 "RSSI" = "RSSI";
 "Noise" = "Bruit";
 "SNR" = "SNR";
@@ -185,3 +186,61 @@
 "New Zealand" = "Nouvelle-Zélande";
 "Brazil" = "Brésil";
 "Mexico" = "Mexique";
+
+/* Inspector additions */
+"Quality" = "Qualité";
+"Excellent" = "Excellente";
+"Good" = "Bonne";
+"Fair" = "Moyenne";
+"Weak" = "Faible";
+"Interface MAC" = "MAC de l’interface";
+"First Seen" = "Première détection";
+"Last Seen" = "Dernière détection";
+"Scan Hits" = "Détections";
+"Channel Utilization" = "Utilisation du canal";
+"Associated Clients" = "Clients associés";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "L’analyse Wi-Fi a expiré. La prochaine passe réessaiera automatiquement.";
+
+/* Signal history and security hints */
+"Signal History" = "Historique du signal";
+"Samples" = "Échantillons";
+"Range" = "Plage";
+"Same-Channel Networks" = "Réseaux sur le même canal";
+"This network is open — traffic is not encrypted." = "Ce réseau est ouvert — le trafic n’est pas chiffré.";
+"WEP is outdated and insecure." = "Le WEP est obsolète et non sécurisé.";
+"Signal history chart" = "Graphique d’historique du signal";
+
+/* Network interfaces */
+"IPv4 Address" = "Adresse IPv4";
+"IPv6 Address" = "Adresse IPv6";
+"Subnet Mask" = "Masque de sous-réseau";
+"Router" = "Routeur";
+"DHCP Server" = "Serveur DHCP";
+"DNS Servers" = "Serveurs DNS";
+"Choose which Wi-Fi interface to scan" = "Choisir l’interface Wi-Fi à analyser";
+
+/* Stability test */
+"Stability Test" = "Test de stabilité";
+"Open a window to probe this connection's stability" = "Ouvrir une fenêtre pour tester la stabilité de cette connexion";
+"Running" = "En cours";
+"Stopped" = "Arrêté";
+"Target" = "Cible";
+"Gateway" = "Passerelle";
+"DNS Server" = "Serveur DNS";
+"Custom" = "Personnalisé";
+"Host or IP address" = "Hôte ou adresse IP";
+"Packet Loss" = "Perte de paquets";
+"Avg Latency" = "Latence moy.";
+"Min" = "Min";
+"Max" = "Max";
+"Jitter" = "Gigue";
+"Latency History" = "Historique de latence";
+"Sent" = "Envoyés";
+"Received" = "Reçus";
+"Elapsed" = "Temps écoulé";
+"Start Test" = "Démarrer le test";
+"Stop Test" = "Arrêter le test";
+"Timeout" = "Délai dépassé";
+"Could not resolve the target host." = "Impossible de résoudre l'hôte cible.";

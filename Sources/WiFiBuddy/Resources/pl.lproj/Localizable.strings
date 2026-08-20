@@ -1,0 +1,247 @@
+/* App */
+"WiFiBuddy" = "WiFiBuddy";
+
+/* Sidebar */
+"Nearby Wi-Fi" = "Wi-Fi w pobliżu";
+"Discoverable" = "Wykryte";
+"Public" = "Publiczne";
+"Starred" = "Oznaczone gwiazdką";
+"Sort" = "Sortuj";
+"Change list sorting" = "Zmień sortowanie listy";
+"Sort By" = "Sortuj wg";
+"Recommended" = "Zalecane";
+"Signal Strength" = "Siła sygnału";
+"Name (A–Z)" = "Nazwa (A–Z)";
+"Channel" = "Kanał";
+"Region %@" = "Region: %@";
+
+/* Network row */
+"Starred network" = "Sieć oznaczona gwiazdką";
+"Currently connected network" = "Aktualnie połączona sieć";
+"Hidden" = "Ukryta";
+"Ch %d" = "Kanał %d";
+
+/* Signal Map */
+"Signal Map" = "Mapa sygnału";
+"%d visible networks" = "Widoczne sieci: %d";
+"%d starred" = "Z gwiazdką: %d";
+"All Bands" = "Wszystkie pasma";
+"No Visible Networks" = "Brak widocznych sieci";
+"Scan again or switch to another frequency filter." = "Skanuj ponownie lub zmień filtr częstotliwości.";
+"Signal Map Unavailable" = "Mapa sygnału niedostępna";
+"No Supported Channels" = "Brak obsługiwanych kanałów";
+"This band isn't available for the current region or this scan didn't return any legal channels to plot." = "To pasmo jest niedostępne w bieżącym regionie albo skanowanie nie zwróciło żadnych dozwolonych kanałów do narysowania.";
+"Hover to preview a network, or click a curve to inspect it." = "Wskaż sieć, aby wyświetlić podgląd, lub kliknij krzywą, aby wyświetlić szczegóły.";
+"Starred networks use a gold outline, while the selected curve carries the strongest emphasis." = "Sieci oznaczone gwiazdką mają złoty obrys, a wybrana krzywa jest najmocniej wyróżniona.";
+
+/* Inspector */
+"Select a Wi-Fi Network" = "Wybierz sieć Wi-Fi";
+"Choose a network from the sidebar or click a signal curve to inspect its details." = "Wybierz sieć z paska bocznego lub kliknij krzywą sygnału, aby wyświetlić jej szczegóły.";
+"Live Snapshot" = "Podgląd na żywo";
+"Network Details" = "Szczegóły sieci";
+"Observation" = "Obserwacja";
+"Current Link" = "Bieżące połączenie";
+"SSID available" = "SSID dostępny";
+"SSID hidden" = "SSID ukryty";
+"Starred" = "Oznaczona gwiazdką";
+"Owner" = "Połączono";
+"Connected" = "Połączono";
+"RSSI" = "RSSI";
+"Noise" = "Szum";
+"SNR" = "SNR";
+"Center" = "Środek";
+"Width" = "Szerokość";
+"Security" = "Zabezpieczenia";
+"PHY" = "PHY";
+"SSID" = "SSID";
+"MAC / BSSID" = "MAC / BSSID";
+"Band" = "Pasmo";
+"Center Frequency" = "Częstotliwość środkowa";
+"Channel Width" = "Szerokość kanału";
+"PHY Modes" = "Tryby PHY";
+"Country Code" = "Kod kraju";
+"IBSS" = "IBSS";
+"Yes" = "Tak";
+"No" = "Nie";
+"Unknown" = "Nieznane";
+"Unavailable" = "Niedostępne";
+"Beacon Interval" = "Interwał ramek beacon";
+"Information Elements" = "Elementy informacyjne";
+"Interface" = "Interfejs";
+"Transmit Rate" = "Szybkość transmisji";
+
+/* Empty states */
+"Preparing Wi-Fi Analyzer" = "Przygotowywanie analizatora Wi-Fi";
+"WiFiBuddy is warming up the scanner and loading your current environment." = "WiFiBuddy uruchamia skaner i wczytuje bieżące otoczenie.";
+"Scanning Nearby Networks" = "Skanowanie pobliskich sieci";
+"The analyzer is collecting nearby channels and access points now." = "Analizator zbiera teraz informacje o pobliskich kanałach i punktach dostępu.";
+"No Wi-Fi Interface" = "Brak interfejsu Wi-Fi";
+"WiFiBuddy couldn't find a Wi-Fi interface on this Mac." = "WiFiBuddy nie znalazł interfejsu Wi-Fi na tym Macu.";
+"Wi-Fi Is Turned Off" = "Wi-Fi jest wyłączone";
+"Turn Wi-Fi back on to populate the analyzer and inspector." = "Włącz Wi-Fi ponownie, aby wypełnić analizator i inspektora.";
+"Scan Failed" = "Skanowanie nie powiodło się";
+"Run another scan or move to a location with nearby Wi-Fi activity." = "Uruchom kolejne skanowanie lub przejdź w miejsce z aktywnością sieci Wi-Fi.";
+
+/* Permission card */
+"Reveal Network Names" = "Pokaż nazwy sieci";
+"Refreshing Network Names" = "Odświeżanie nazw sieci";
+"Location Access Needed" = "Wymagany dostęp do lokalizacji";
+"Location Services Off" = "Usługi lokalizacji wyłączone";
+"Allow Access" = "Zezwól na dostęp";
+"Open Settings" = "Otwórz ustawienia";
+"Refreshing…" = "Odświeżanie…";
+"Applying the new permission to the current scan." = "Stosowanie nowego uprawnienia do bieżącego skanowania.";
+"Location access reveals SSID and BSSID." = "Dostęp do lokalizacji pozwala wyświetlić SSID i BSSID.";
+"WiFiBuddy rescans automatically after access changes." = "WiFiBuddy automatycznie skanuje ponownie po zmianie dostępu.";
+
+/* Settings */
+"Settings" = "Ustawienia";
+"Preferences" = "Preferencje";
+"Tune scanning cadence and regulatory behavior for WiFiBuddy." = "Dostosuj częstotliwość skanowania i zachowanie regulacyjne WiFiBuddy.";
+"Appearance" = "Wygląd";
+"Theme" = "Motyw";
+"Follow System" = "Zgodnie z systemem";
+"Light" = "Jasny";
+"Dark" = "Ciemny";
+"Scanning" = "Skanowanie";
+"Scan Interval" = "Interwał skanowania";
+"How often WiFiBuddy re-scans nearby access points." = "Jak często WiFiBuddy ponownie skanuje pobliskie punkty dostępu.";
+"%d sec" = "%d s";
+"Include Hidden Networks" = "Uwzględniaj sieci ukryte";
+"Show networks that don't broadcast an SSID." = "Pokazuj sieci, które nie rozgłaszają SSID.";
+"Region & Compliance" = "Region i zgodność";
+"Region Override" = "Wymuszenie regionu";
+"Automatic" = "Automatycznie";
+"Use Automatic unless you need to simulate another regulatory domain. WiFiBuddy still intersects the selected policy with this Mac's supported channels." = "Używaj ustawienia automatycznego, chyba że chcesz symulować inną domenę regulacyjną. WiFiBuddy i tak ograniczy wybrane zasady do kanałów obsługiwanych przez tego Maca.";
+"Done" = "Gotowe";
+
+/* Toolbar */
+"Run a new Wi-Fi scan now" = "Uruchom teraz nowe skanowanie Wi-Fi";
+"Open WiFiBuddy settings" = "Otwórz ustawienia WiFiBuddy";
+
+/* Language card */
+"Language" = "Język";
+"Display Language" = "Język wyświetlania";
+"Changes take effect the next time WiFiBuddy launches." = "Zmiany zaczną obowiązywać przy następnym uruchomieniu WiFiBuddy.";
+"System Default" = "Domyślny systemowy";
+"English" = "English";
+
+/* Additional UI */
+"Copy SSID" = "Kopiuj SSID";
+"Copy BSSID" = "Kopiuj BSSID";
+"Remove Star" = "Usuń gwiazdkę";
+"Star Network" = "Oznacz sieć gwiazdką";
+"Listening for networks…" = "Nasłuchiwanie sieci…";
+"%d visible" = "Widoczne: %d";
+"Nearby metadata is updating now." = "Metadane pobliskich sieci są teraz aktualizowane.";
+"Signal levels still work before names are available." = "Poziomy sygnału działają, zanim nazwy będą dostępne.";
+"Nearby networks will appear here after the next scan." = "Pobliskie sieci pojawią się tutaj po następnym skanowaniu.";
+"This scan still exposes signal levels even when names stay hidden." = "To skanowanie nadal pokazuje poziomy sygnału, nawet gdy nazwy pozostają ukryte.";
+"Preparing Network Detail" = "Przygotowywanie szczegółów sieci";
+"Waiting for the first scan to finish — details will appear as soon as a network is picked up." = "Oczekiwanie na zakończenie pierwszego skanowania — szczegóły pojawią się, gdy tylko zostanie wykryta sieć.";
+"The signal map becomes available once WiFiBuddy can access a Wi-Fi interface." = "Mapa sygnału stanie się dostępna, gdy WiFiBuddy uzyska dostęp do interfejsu Wi-Fi.";
+"Wi-Fi Is Off" = "Wi-Fi jest wyłączone";
+"Turn Wi-Fi on to populate the channel graph." = "Włącz Wi-Fi, aby wypełnić wykres kanałów.";
+"Wi-Fi signal map" = "Mapa sygnału Wi-Fi";
+"Hover or click a curve to inspect a network" = "Wskaż lub kliknij krzywą, aby wyświetlić szczegóły sieci";
+"Preparing scan…" = "Przygotowywanie skanowania…";
+"Scanning nearby networks…" = "Skanowanie pobliskich sieci…";
+"No Wi-Fi interface" = "Brak interfejsu Wi-Fi";
+"Wi-Fi is off" = "Wi-Fi jest wyłączone";
+"Scan failed" = "Skanowanie nie powiodło się";
+"No networks in range" = "Brak sieci w zasięgu";
+"Just now" = "Przed chwilą";
+"The Wi-Fi scan couldn't complete. Try again in a moment." = "Nie udało się ukończyć skanowania Wi-Fi. Spróbuj ponownie za chwilę.";
+"%.1f Mbps" = "%.1f Mb/s";
+"%.1f ms" = "%.1f ms";
+"%d dBm" = "%d dBm";
+"Open" = "Otwarta";
+"WEP" = "WEP";
+"WPA" = "WPA";
+"WPA2" = "WPA2";
+"WPA3" = "WPA3";
+"Mixed" = "Mieszana";
+"OWE" = "OWE";
+"Enterprise" = "Enterprise";
+
+/* Region and shared values */
+"Hidden Network" = "Sieć ukryta";
+"N/A" = "N/D";
+"Scanning…" = "Skanowanie…";
+"Global Conservative Default" = "Globalne domyślne (ostrożne)";
+"United States" = "Stany Zjednoczone";
+"Canada" = "Kanada";
+"European Union (ETSI)" = "Unia Europejska (ETSI)";
+"United Kingdom" = "Wielka Brytania";
+"Germany" = "Niemcy";
+"France" = "Francja";
+"Japan" = "Japonia";
+"South Korea" = "Korea Południowa";
+"China Mainland" = "Chiny kontynentalne";
+"Hong Kong SAR" = "Hongkong SAR";
+"Taiwan" = "Tajwan";
+"Singapore" = "Singapur";
+"India" = "Indie";
+"Australia" = "Australia";
+"New Zealand" = "Nowa Zelandia";
+"Brazil" = "Brazylia";
+"Mexico" = "Meksyk";
+
+/* Inspector additions */
+"Quality" = "Jakość";
+"Excellent" = "Znakomita";
+"Good" = "Dobra";
+"Fair" = "Przeciętna";
+"Weak" = "Słaba";
+"Interface MAC" = "MAC interfejsu";
+"First Seen" = "Po raz pierwszy wykryta";
+"Last Seen" = "Ostatnio wykryta";
+"Scan Hits" = "Wykrycia w skanach";
+"Channel Utilization" = "Wykorzystanie kanału";
+"Associated Clients" = "Powiązani klienci";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "Skanowanie Wi-Fi przekroczyło limit czasu. Następna próba rozpocznie się automatycznie.";
+
+
+/* Signal history and security hints */
+"Signal History" = "Historia sygnału";
+"Samples" = "Próbki";
+"Range" = "Zakres";
+"Same-Channel Networks" = "Sieci na tym samym kanale";
+"This network is open — traffic is not encrypted." = "Ta sieć jest otwarta — ruch nie jest szyfrowany.";
+"WEP is outdated and insecure." = "WEP jest przestarzały i nie zapewnia bezpieczeństwa.";
+"Signal history chart" = "Wykres historii sygnału";
+
+/* Network interfaces */
+"IPv4 Address" = "Adres IPv4";
+"IPv6 Address" = "Adres IPv6";
+"Subnet Mask" = "Maska podsieci";
+"Router" = "Router";
+"DHCP Server" = "Serwer DHCP";
+"DNS Servers" = "Serwery DNS";
+"Choose which Wi-Fi interface to scan" = "Wybierz interfejs Wi-Fi do skanowania";
+
+/* Stability test */
+"Stability Test" = "Test stabilności";
+"Open a window to probe this connection's stability" = "Otwórz okno, aby sprawdzić stabilność tego połączenia";
+"Running" = "W trakcie";
+"Stopped" = "Zatrzymano";
+"Target" = "Cel";
+"Gateway" = "Brama";
+"DNS Server" = "Serwer DNS";
+"Custom" = "Własny";
+"Host or IP address" = "Host lub adres IP";
+"Packet Loss" = "Utrata pakietów";
+"Avg Latency" = "Śr. opóźnienie";
+"Min" = "Min";
+"Max" = "Maks";
+"Jitter" = "Jitter";
+"Latency History" = "Historia opóźnień";
+"Sent" = "Wysłano";
+"Received" = "Odebrano";
+"Elapsed" = "Upłynęło";
+"Start Test" = "Rozpocznij test";
+"Stop Test" = "Zatrzymaj test";
+"Timeout" = "Przekroczono limit czasu";
+"Could not resolve the target host." = "Nie można rozpoznać hosta docelowego.";

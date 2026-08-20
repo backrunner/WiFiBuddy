@@ -3,8 +3,8 @@
 
 /* Sidebar */
 "Nearby Wi-Fi" = "Nearby Wi-Fi";
-"Visible" = "Visible";
-"Named" = "Named";
+"Discoverable" = "Discovered";
+"Public" = "Public";
 "Starred" = "Starred";
 "Sort" = "Sort";
 "Change list sorting" = "Change list sorting";
@@ -17,6 +17,7 @@
 
 /* Network row */
 "Starred network" = "Starred network";
+"Connected network" = "Connected network";
 "Currently connected network" = "Currently connected network";
 "Hidden" = "Hidden";
 "Ch %d" = "Ch %d";
@@ -44,7 +45,7 @@
 "SSID available" = "SSID available";
 "SSID hidden" = "SSID hidden";
 "Starred" = "Starred";
-"Owner" = "Owner";
+"Connected" = "Connected";
 "RSSI" = "RSSI";
 "Noise" = "Noise";
 "SNR" = "SNR";
@@ -185,3 +186,67 @@
 "New Zealand" = "New Zealand";
 "Brazil" = "Brazil";
 "Mexico" = "Mexico";
+
+/* Inspector additions */
+"Quality" = "Quality";
+"Excellent" = "Excellent";
+"Good" = "Good";
+"Fair" = "Fair";
+"Weak" = "Weak";
+"Interface MAC" = "Interface MAC";
+"First Seen" = "First Seen";
+"Last Seen" = "Last Seen";
+"Scan Hits" = "Scan Hits";
+"Channel Utilization" = "Channel Utilization";
+"Associated Clients" = "Associated Clients";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "The Wi-Fi scan timed out. The next pass will retry automatically.";
+
+/* Signal history and security hints */
+"Signal History" = "Signal History";
+"Samples" = "Samples";
+"Range" = "Range";
+"Same-Channel Networks" = "Same-Channel Networks";
+"This network is open — traffic is not encrypted." = "This network is open — traffic is not encrypted.";
+"WEP is outdated and insecure." = "WEP is outdated and insecure.";
+"Signal history chart" = "Signal history chart";
+
+/* Network interfaces */
+"IPv4 Address" = "IPv4 Address";
+"IPv6 Address" = "IPv6 Address";
+"Subnet Mask" = "Subnet Mask";
+"Router" = "Router";
+"DHCP Server" = "DHCP Server";
+"DNS Servers" = "DNS Servers";
+"Choose which Wi-Fi interface to scan" = "Choose which Wi-Fi interface to scan";
+
+/* Stability test */
+"Stability Test" = "Stability Test";
+"Open a window to probe this connection's stability" = "Open a window to probe this connection's stability";
+"Running" = "Running";
+"Stopped" = "Stopped";
+"Target" = "Target";
+"Gateway" = "Gateway";
+"DNS Server" = "DNS Server";
+"Custom" = "Custom";
+"Host or IP address" = "Host or IP address";
+"Packet Loss" = "Packet Loss";
+"Avg Latency" = "Avg Latency";
+"Min" = "Min";
+"Max" = "Max";
+"Jitter" = "Jitter";
+"Latency History" = "Latency History";
+"Signal & Latency" = "Signal & Latency";
+"Sent" = "Sent";
+"Received" = "Received";
+"Elapsed" = "Elapsed";
+"Start Test" = "Start Test";
+"Stop Test" = "Stop Test";
+"Timeout" = "Timeout";
+"Could not resolve the target host." = "Could not resolve the target host.";
+"Advanced" = "Advanced";
+"Advanced probe settings" = "Advanced probe settings";
+"Payload" = "Payload";
+"ICMP payload bytes per ping. Larger sizes stress MTU and fragmentation." = "ICMP payload bytes per ping. Larger sizes stress MTU and fragmentation.";
+"ICMP payload bytes per ping. Stop the test to change it." = "ICMP payload bytes per ping. Stop the test to change it.";

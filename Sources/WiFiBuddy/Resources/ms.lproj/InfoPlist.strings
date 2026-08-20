@@ -1,0 +1,4 @@
+"NSLocationWhenInUseUsageDescription" = "WiFiBuddy menggunakan akses lokasi untuk membaca metadata Wi-Fi seperti SSID, BSSID, kod negara, dan untuk menjana cadangan saluran mengikut wilayah.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "WiFiBuddy memastikan akses lokasi sentiasa didayakan supaya metadata Wi-Fi (SSID, BSSID, kod negara) kekal tersedia merentasi imbasan tanpa menggesa anda pada setiap pelancaran.";
+"NSLocationUsageDescription" = "WiFiBuddy menggunakan akses lokasi untuk membaca metadata Wi-Fi seperti SSID, BSSID, dan kod negara bagi cadangan saluran mengikut wilayah.";
+"NSLocalNetworkUsageDescription" = "WiFiBuddy menyelidik penghala atau pelayan DNS anda pada rangkaian setempat untuk mengukur kestabilan sambungan (latensi, jitter dan kehilangan paket).";

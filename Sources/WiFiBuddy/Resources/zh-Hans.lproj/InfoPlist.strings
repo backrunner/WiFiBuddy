@@ -1,3 +1,4 @@
 "NSLocationWhenInUseUsageDescription" = "WiFiBuddy 使用定位权限来读取 Wi-Fi 元数据，例如 SSID、BSSID、国家/地区代码，并生成符合地区规则的信道建议。";
 "NSLocationAlwaysAndWhenInUseUsageDescription" = "WiFiBuddy 会保持定位访问始终启用，让 Wi-Fi 元数据（SSID、BSSID、国家/地区代码）在多次扫描中保持可用，而不必每次启动都重新请求。";
 "NSLocationUsageDescription" = "WiFiBuddy 使用定位权限来读取 Wi-Fi 元数据，例如 SSID、BSSID 和国家/地区代码，用于生成符合地区规则的信道建议。";
+"NSLocalNetworkUsageDescription" = "WiFiBuddy 会在本地网络中探测你的路由器或 DNS 服务器，以评估连接稳定性（延迟、抖动和丢包率）。";

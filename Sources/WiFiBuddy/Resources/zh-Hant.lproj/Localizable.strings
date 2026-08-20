@@ -3,8 +3,8 @@
 
 /* Sidebar */
 "Nearby Wi-Fi" = "附近 Wi-Fi";
-"Visible" = "可見";
-"Named" = "已命名";
+"Discoverable" = "可發現";
+"Public" = "公開可見";
 "Starred" = "已加星號";
 "Sort" = "排序";
 "Change list sorting" = "變更列表排序";
@@ -37,21 +37,23 @@
 /* Inspector */
 "Select a Wi-Fi Network" = "選取 Wi-Fi 網路";
 "Choose a network from the sidebar or click a signal curve to inspect its details." = "從側邊欄選擇網路，或點按訊號曲線查看詳細資訊。";
-"Live Snapshot" = "即時快照";
+"Live Snapshot" = "基本資訊";
 "Network Details" = "網路詳情";
 "Observation" = "觀測";
 "Current Link" = "目前連線";
 "SSID available" = "SSID 可用";
 "SSID hidden" = "SSID 隱藏";
 "Starred" = "已加星號";
-"Owner" = "所屬";
-"RSSI" = "RSSI";
+"Owner" = "已連線";
+"Connected" = "已連線";
+"Connected" = "已連線";
+"RSSI" = "訊號強度";
 "Noise" = "雜訊";
 "SNR" = "SNR";
 "Center" = "中心";
 "Width" = "寬度";
 "Security" = "安全性";
-"PHY" = "PHY";
+"PHY" = "實體層";
 "SSID" = "SSID";
 "MAC / BSSID" = "MAC / BSSID";
 "Band" = "頻段";
@@ -185,3 +187,61 @@
 "New Zealand" = "紐西蘭";
 "Brazil" = "巴西";
 "Mexico" = "墨西哥";
+
+/* Inspector additions */
+"Quality" = "品質";
+"Excellent" = "極佳";
+"Good" = "良好";
+"Fair" = "普通";
+"Weak" = "微弱";
+"Interface MAC" = "介面 MAC";
+"First Seen" = "首次偵測";
+"Last Seen" = "最近偵測";
+"Scan Hits" = "掃描命中次數";
+"Channel Utilization" = "頻道使用率";
+"Associated Clients" = "已連線的用戶端";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "Wi-Fi 掃描逾時。下一次掃描會自動重試。";
+
+/* Signal history and security hints */
+"Signal History" = "訊號歷史記錄";
+"Samples" = "取樣數";
+"Range" = "範圍";
+"Same-Channel Networks" = "同頻道網路";
+"This network is open — traffic is not encrypted." = "此網路為開放網路 — 流量未加密。";
+"WEP is outdated and insecure." = "WEP 已過時且不安全。";
+"Signal history chart" = "訊號歷史記錄圖表";
+
+/* Network interfaces */
+"IPv4 Address" = "IPv4 位址";
+"IPv6 Address" = "IPv6 位址";
+"Subnet Mask" = "子網路遮罩";
+"Router" = "路由器";
+"DHCP Server" = "DHCP 伺服器";
+"DNS Servers" = "DNS 伺服器";
+"Choose which Wi-Fi interface to scan" = "選擇要掃描的 Wi-Fi 網卡";
+
+/* Stability test */
+"Stability Test" = "穩定性測試";
+"Open a window to probe this connection's stability" = "打開視窗測試目前連線的穩定性";
+"Running" = "執行中";
+"Stopped" = "已停止";
+"Target" = "目標";
+"Gateway" = "閘道器";
+"DNS Server" = "DNS 伺服器";
+"Custom" = "自訂";
+"Host or IP address" = "主機名稱或 IP 位址";
+"Packet Loss" = "封包遺失率";
+"Avg Latency" = "平均延遲";
+"Min" = "最小";
+"Max" = "最大";
+"Jitter" = "抖動";
+"Latency History" = "延遲歷史";
+"Sent" = "已傳送";
+"Received" = "已接收";
+"Elapsed" = "已用時間";
+"Start Test" = "開始測試";
+"Stop Test" = "停止測試";
+"Timeout" = "逾時";
+"Could not resolve the target host." = "無法解析目標主機。";

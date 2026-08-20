@@ -3,8 +3,8 @@
 
 /* Sidebar */
 "Nearby Wi-Fi" = "近くの Wi-Fi";
-"Visible" = "検出";
-"Named" = "識別済み";
+"Discoverable" = "検出可能";
+"Public" = "公開";
 "Starred" = "スター";
 "Sort" = "並び替え";
 "Change list sorting" = "リストの並び替えを変更";
@@ -44,7 +44,9 @@
 "SSID available" = "SSID あり";
 "SSID hidden" = "SSID 非公開";
 "Starred" = "スター";
-"Owner" = "自分";
+"Owner" = "接続中";
+"Connected" = "接続中";
+"Connected" = "接続中";
 "RSSI" = "RSSI";
 "Noise" = "ノイズ";
 "SNR" = "SNR";
@@ -185,3 +187,62 @@
 "New Zealand" = "ニュージーランド";
 "Brazil" = "ブラジル";
 "Mexico" = "メキシコ";
+
+
+/* Inspector additions */
+"Quality" = "品質";
+"Excellent" = "非常に強い";
+"Good" = "強い";
+"Fair" = "普通";
+"Weak" = "弱い";
+"Interface MAC" = "インターフェイス MAC";
+"First Seen" = "初回検出";
+"Last Seen" = "最終検出";
+"Scan Hits" = "検出回数";
+"Channel Utilization" = "チャネル使用率";
+"Associated Clients" = "接続中のクライアント";
+"%d TU (≈%d ms)" = "%d TU (≈%d ms)";
+"%d%%" = "%d%%";
+"The Wi-Fi scan timed out. The next pass will retry automatically." = "Wi-Fi スキャンがタイムアウトしました。次回のスキャンで自動的に再試行します。";
+
+/* Signal history and security hints */
+"Signal History" = "信号強度の履歴";
+"Samples" = "サンプル数";
+"Range" = "範囲";
+"Same-Channel Networks" = "同一チャネルのネットワーク";
+"This network is open — traffic is not encrypted." = "このネットワークはオープンです — 通信は暗号化されていません。";
+"WEP is outdated and insecure." = "WEP は時代遅れで安全ではありません。";
+"Signal history chart" = "信号強度の履歴チャート";
+
+/* Network interfaces */
+"IPv4 Address" = "IPv4 アドレス";
+"IPv6 Address" = "IPv6 アドレス";
+"Subnet Mask" = "サブネットマスク";
+"Router" = "ルーター";
+"DHCP Server" = "DHCP サーバー";
+"DNS Servers" = "DNS サーバー";
+"Choose which Wi-Fi interface to scan" = "スキャンに使用する Wi-Fi インターフェイスを選択";
+
+/* Stability test */
+"Stability Test" = "安定性テスト";
+"Open a window to probe this connection's stability" = "この接続の安定性をテストするウィンドウを開く";
+"Running" = "実行中";
+"Stopped" = "停止";
+"Target" = "ターゲット";
+"Gateway" = "ゲートウェイ";
+"DNS Server" = "DNS サーバー";
+"Custom" = "カスタム";
+"Host or IP address" = "ホスト名または IP アドレス";
+"Packet Loss" = "パケットロス";
+"Avg Latency" = "平均レイテンシ";
+"Min" = "最小";
+"Max" = "最大";
+"Jitter" = "ジッター";
+"Latency History" = "レイテンシ履歴";
+"Sent" = "送信";
+"Received" = "受信";
+"Elapsed" = "経過時間";
+"Start Test" = "テスト開始";
+"Stop Test" = "テスト停止";
+"Timeout" = "タイムアウト";
+"Could not resolve the target host." = "ターゲットホストを解決できませんでした。";

@@ -534,9 +534,9 @@ struct FavoriteHighlightTag: View {
     }
 }
 
-struct OwnerHighlightTag: View {
+struct ConnectedHighlightTag: View {
     var body: some View {
-        Label("Owner", systemImage: "house.fill")
+        Label("Connected", systemImage: "wifi.circle.fill")
             .font(.caption2.weight(.semibold))
             .padding(.horizontal, 8)
             .padding(.vertical, 4)
@@ -548,6 +548,9 @@ struct OwnerHighlightTag: View {
             .foregroundStyle(.green)
     }
 }
+
+// Deprecated: Use ConnectedHighlightTag instead
+typealias OwnerHighlightTag = ConnectedHighlightTag
 
 /// Small capsule used inside list rows to show channel/width/security.
 struct RowChip: View {
