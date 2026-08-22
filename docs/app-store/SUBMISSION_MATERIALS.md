@@ -5,14 +5,14 @@ version page in App Store Connect.
 
 ## Build Facts
 
-- App name: WiFiBuddy
+- App name (bundle/display name): WiFiBuddy
 - Bundle ID: `com.alkinum.wifibuddy`
 - SKU: `wifibuddy-macos`
 - Platform: macOS
 - Minimum macOS version: 14.0
 - Category: Utilities
-- Current version: 0.2.0
-- Build number: 6
+- Current version: 0.3.0
+- Build number: 11
 - Export compliance: `ITSAppUsesNonExemptEncryption = false`
 - Encryption answer: The app does not use non-exempt encryption.
 - Location permission reason: macOS requires Core Location permission before
@@ -20,13 +20,17 @@ version page in App Store Connect.
 
 ## App Information
 
-### Name
+### Recommended App Store Name
 
-WiFiBuddy
+WiFiBuddy: WiFi Analyzer
+
+This is an ASO recommendation for the App Store listing name. Keep the
+shorter `WiFiBuddy` name if the existing listing already has strong brand
+recognition or if the name is not available in the target storefront.
 
 ### Subtitle
 
-Visual Wi-Fi Analyzer
+Signal Map & Ping Test
 
 ### Category
 
@@ -45,42 +49,62 @@ contests, medical content, or unrestricted social features.
 
 ### Promotional Text
 
-Map nearby Wi-Fi signals, inspect channel overlap, and choose cleaner bands on
-your Mac.
+See nearby Wi-Fi networks, compare channel congestion, inspect signal quality,
+and test connection stability with latency, jitter, and packet-loss metrics.
 
 ### Description
 
-WiFiBuddy is a modern Wi-Fi analyzer for Mac that helps you understand the
-wireless networks around you without sending scan data anywhere.
+WiFiBuddy is a Wi-Fi analyzer and network diagnostic tool built for Mac. It
+helps you find channel congestion, inspect nearby access points, and diagnose
+an unstable connection without uploading your scan data.
 
-See nearby access points in a live signal map, compare 2.4 GHz, 5 GHz, and
-6 GHz channel usage, and open detailed snapshots for signal strength, noise,
-SNR, channel width, security, PHY mode, BSSID, frequency, country code, and
-scan history.
+Explore 2.4 GHz, 5 GHz, and 6 GHz networks on a live signal map. Compare signal
+strength and channel overlap, then inspect the details behind each connection.
+When Wi-Fi feels unreliable, run a stability test to track latency, jitter,
+packet loss, and signal strength together in real time.
 
 Highlights:
 
-- Live visual channel map for nearby Wi-Fi networks
-- Per-network details including RSSI, noise, SNR, channel width, security, and
-  PHY mode
-- Region-aware channel recommendations based on the local regulatory domain
-- Starred networks for quick follow-up
-- Sorting and filtering across visible, named, and favorited networks
-- Multilingual interface with ten included localizations
-- Private on-device scanning with no analytics SDK and no cloud upload
+- Live Wi-Fi scanner and visual channel map
+- Channel-overlap views for 2.4 GHz, 5 GHz, and 6 GHz bands
+- Connection stability testing for your gateway, DNS server, or a custom host
+- Live latency, jitter, packet-loss, and RSSI charts
+- Detailed RSSI, noise, SNR, security, PHY mode, channel width, BSSID, and
+  frequency data
+- Signal history, channel utilization, associated client count, and same-channel
+  network insights when available
+- IPv4, IPv6, router, DHCP, and DNS details for the current connection
+- Region-aware channel guidance based on the local regulatory domain
+- Starred networks, flexible sorting, and hidden-network support
+- Interface available in 20 languages
+- Private on-device scanning with no account, analytics SDK, or cloud upload
 
 WiFiBuddy uses CoreWLAN and Core Location on macOS. Location permission is
 requested only because macOS gates SSID, BSSID, and country-code Wi-Fi metadata
-behind that permission. Scan results are processed locally on your Mac.
+behind that permission. Scan results and diagnostic measurements are processed
+locally on your Mac.
 
 ### Keywords
 
-wifi,wi-fi,wireless,analyzer,network,signal,channel,scanner,rssi,mac
+wireless,network,scanner,diagnostic,channel,latency,jitter,packet loss,rssi,bssid,router,dns,monitor
 
 ### What's New
 
-Initial App Store release with live Wi-Fi signal maps, network inspection,
-region-aware channel guidance, starred networks, and multilingual support.
+WiFiBuddy 0.3.0 adds new tools for diagnosing slow or unstable connections:
+
+- Run a new Stability Test against your gateway, DNS server, or a custom host.
+- View latency, jitter, packet loss, and Wi-Fi signal strength together in a
+  live chart.
+- Track signal history and inspect channel utilization, nearby client counts,
+  same-channel networks, and security warnings.
+- See additional connection details, including IPv4, IPv6, router, DHCP, DNS,
+  and interface information.
+- Choose a Wi-Fi interface when your Mac has more than one.
+- Keep working through temporary scan failures with timeouts, cached results,
+  and automatic retries.
+- Use WiFiBuddy in 20 languages, up from 4 in version 0.2.0.
+
+This update also includes a refreshed app icon and interface refinements.
 
 ## Simplified Chinese Metadata
 
@@ -106,7 +130,7 @@ BSSID、频率、国家/地区代码和扫描历史。
 - 基于本地监管区域的信道建议
 - 星标网络，方便持续关注
 - 按可见、已命名和已收藏网络排序与筛选
-- 内置十种界面语言
+- 内置二十种界面语言
 - 本机处理扫描数据，无分析 SDK，无云端上传
 
 WiFiBuddy 使用 macOS 的 CoreWLAN 和 Core Location。请求定位权限只是因为
@@ -115,12 +139,13 @@ macOS 将 SSID、BSSID 和国家/地区代码等 Wi-Fi 元数据放在定位权�
 
 ### Keywords
 
-wifi,wi-fi,无线,网络,信号,信道,扫描,分析,频段,mac
+wifi,wi-fi,无线,网络,信号,信道,扫描,诊断,延迟,抖动,丢包,路由器,mac
 
 ### What's New
 
-首次 App Store 发布，包含实时 Wi-Fi 信号图、网络详情、地区信道建议、星标网络
-和多语言支持。
+WiFiBuddy 0.3.0 新增网络稳定性测试，可实时查看延迟、抖动、丢包率和 Wi-Fi
+信号强度；同时扩展网络详情、信号历史和扫描可靠性，并将界面语言从 4 种增加到
+20 种。
 
 ## Screenshots
 
@@ -134,7 +159,11 @@ Upload these macOS screenshots in order:
 
 1. `01-light-overview.png` - Visual Wi-Fi scanning
 2. `02-dark-overview.png` - Find cleaner channels
-3. `03-private-channel-insight.png` - Private by design
+3. `03-private-channel-insight.png` - Inspect network details and privacy
+
+For the strongest v0.3.0 conversion story, use a real Stability Test window
+for the third screenshot when available. Show the latency, jitter, packet-loss,
+and signal chart with a readable result; do not use a simulated or empty test.
 
 Each generated screenshot is `2880 x 1800` PNG, a 16:10 macOS App Store
 screenshot size.
@@ -144,6 +173,39 @@ Regenerate them after updating source screenshots:
 ```bash
 Scripts/generate_app_store_screenshots.swift
 ```
+
+## Apple Search Optimization
+
+The recommended English listing puts the highest-intent terms in the indexed
+name, subtitle, and keyword fields, then uses promotional text for conversion:
+
+| Field | Recommendation | Length |
+| :-- | :-- | :--: |
+| App name | `WiFiBuddy: WiFi Analyzer` | 24 / 30 |
+| Subtitle | `Signal Map & Ping Test` | 22 / 30 |
+| Promotional text | See the English promotional text above. | 155 / 170 |
+| Keywords | `wireless,network,scanner,diagnostic,channel,latency,jitter,packet loss,rssi,bssid,router,dns,monitor` | 100 / 100 |
+
+Use the keyword field as a comma-separated list with no repeated terms from the
+name or subtitle. Do not add competitor names, claims the app cannot verify,
+or terms such as “internet speed test”: WiFiBuddy measures connection
+stability and ICMP latency, not download/upload throughput.
+
+Localize the name, subtitle, promotional text, description, and keyword field
+for each important storefront rather than translating only the app interface.
+Start with English (US), English (UK), Simplified Chinese, Japanese, German,
+French, and Spanish based on the included localizations and expected Mac
+audience. Review search terms and conversion separately by storefront.
+
+Use screenshots to sell the workflow, in this order: discover nearby networks,
+choose a cleaner channel, inspect a network, then test stability. Keep the
+headline on each image benefit-led and legible at thumbnail size. The first
+screenshot should show the signal map; the v0.3.0 stability chart is the best
+candidate for the third or fourth position.
+
+After release, monitor impressions, product-page views, conversion rate,
+search terms, and review themes in App Store Connect. Change one metadata
+variable at a time and keep a dated record so gains can be attributed.
 
 ## App Review Notes
 
