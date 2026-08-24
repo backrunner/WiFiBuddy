@@ -87,7 +87,7 @@
 "Refreshing Network Names" = "Обновление имён сетей";
 "Location Access Needed" = "Требуется доступ к геопозиции";
 "Location Services Off" = "Службы геолокации выключены";
-"Allow Access" = "Разрешить доступ";
+"Continue" = "Продолжить";
 "Open Settings" = "Открыть настройки";
 "Refreshing…" = "Обновление…";
 "Applying the new permission to the current scan." = "Применение нового разрешения к текущему сканированию.";

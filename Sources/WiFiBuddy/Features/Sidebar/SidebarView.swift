@@ -218,7 +218,7 @@ struct SidebarView: View {
 
         switch permissionService.authorizationStatus {
         case .notDetermined:
-            return "Allow Access"
+            return "Reveal Network Names"
         case .denied, .restricted:
             return "Location Access Needed"
         default:
@@ -230,7 +230,8 @@ struct SidebarView: View {
         if isAwaitingPermissionRefresh {
             return "Applying the new permission to the current scan."
         }
-        if filteredObservations.isEmpty == false && namedNetworkCount == 0 {
+        if permissionService.authorizationStatus == .notDetermined
+            || (filteredObservations.isEmpty == false && namedNetworkCount == 0) {
             return "Location access reveals SSID and BSSID."
         }
 
@@ -571,7 +572,7 @@ struct SidebarView: View {
                     .stroke(Color.primary.opacity(0.08), lineWidth: 1)
             )
         } else if permissionService.authorizationStatus == .notDetermined {
-            Button("Allow Access") {
+            Button("Continue") {
                 permissionService.requestAuthorization()
             }
             .buttonStyle(.borderedProminent)

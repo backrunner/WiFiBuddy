@@ -88,7 +88,7 @@
 "Refreshing Network Names" = "ネットワーク名を更新中";
 "Location Access Needed" = "位置情報の許可が必要";
 "Location Services Off" = "位置情報サービスがオフ";
-"Allow Access" = "アクセスを許可";
+"Continue" = "続ける";
 "Open Settings" = "設定を開く";
 "Refreshing…" = "更新中…";
 "Applying the new permission to the current scan." = "新しい権限を現在のスキャンに適用しています。";
