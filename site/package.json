@@ -1,0 +1,28 @@
+{
+  "name": "@wifibuddy/site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Official website and documentation for WiFiBuddy.",
+  "scripts": {
+    "dev": "vite dev --host 0.0.0.0",
+    "build": "vite build",
+    "build:static": "WIFIBUDDY_SITE_BUILD_MODE=static vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "check": "svelte-kit sync && tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@sveltejs/adapter-cloudflare": "7.2.9",
+    "@sveltejs/adapter-static": "3.0.10",
+    "@sveltejs/kit": "2.70.3",
+    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@lucide/svelte": "1.33.0",
+    "svedocs": "0.1.1-beta.2",
+    "svelte": "5.56.10",
+    "vite": "8.2.2"
+  },
+  "devDependencies": {
+    "@types/node": "25.0.3",
+    "typescript": "6.0.3"
+  }
+}

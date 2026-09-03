@@ -104,8 +104,8 @@ and team selection.
 The scripts read `version.env`:
 
 ```bash
-MARKETING_VERSION=0.2.0
-BUILD_NUMBER=6
+MARKETING_VERSION=0.3.0
+BUILD_NUMBER=11
 ```
 
 Xcode also reads `Config/Version.xcconfig`, which is kept in sync for the
@@ -139,7 +139,7 @@ bash Scripts/bump_build_number.sh --set 42
 For a tagged release, commit all changes first, then run:
 
 ```bash
-bash Scripts/tag_release.sh 0.2.0-beta.1 --push
+bash Scripts/tag_release.sh 0.3.0-beta.1 --push
 ```
 
 `tag_release.sh` increments `BUILD_NUMBER`, updates both version files, commits

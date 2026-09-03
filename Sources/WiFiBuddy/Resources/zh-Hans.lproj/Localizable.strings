@@ -88,7 +88,7 @@
 "Refreshing Network Names" = "正在刷新网络名称";
 "Location Access Needed" = "需要定位权限";
 "Location Services Off" = "定位服务已关闭";
-"Allow Access" = "允许访问";
+"Continue" = "继续";
 "Open Settings" = "打开设置";
 "Refreshing…" = "刷新中…";
 "Applying the new permission to the current scan." = "正在将新权限应用到当前扫描。";

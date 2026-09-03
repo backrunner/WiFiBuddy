@@ -88,7 +88,7 @@
 "Refreshing Network Names" = "네트워크 이름 새로고침 중";
 "Location Access Needed" = "위치 권한이 필요합니다";
 "Location Services Off" = "위치 서비스 꺼짐";
-"Allow Access" = "접근 허용";
+"Continue" = "계속";
 "Open Settings" = "설정 열기";
 "Refreshing…" = "새로고침 중…";
 "Applying the new permission to the current scan." = "새 권한을 현재 스캔에 적용하는 중입니다.";

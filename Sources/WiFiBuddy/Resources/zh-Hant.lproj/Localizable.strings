@@ -88,7 +88,7 @@
 "Refreshing Network Names" = "正在重新整理網路名稱";
 "Location Access Needed" = "需要位置存取權";
 "Location Services Off" = "定位服務已關閉";
-"Allow Access" = "允許存取";
+"Continue" = "繼續";
 "Open Settings" = "開啟設定";
 "Refreshing…" = "正在重新整理…";
 "Applying the new permission to the current scan." = "正在將新權限套用到目前掃描。";

@@ -157,13 +157,13 @@ Config/Version.xcconfig
 Current shape:
 
 ```bash
-MARKETING_VERSION=0.2.0
-BUILD_NUMBER=6
+MARKETING_VERSION=0.3.0
+BUILD_NUMBER=11
 ```
 
 Rules:
 
-- `MARKETING_VERSION` is the App Store version, for example `0.2.0`.
+- `MARKETING_VERSION` is the App Store version, for example `0.3.0`.
 - `BUILD_NUMBER` is the App Store Connect build number.
 - Each upload for the same marketing version needs a new build number.
 - The App Store version created in App Store Connect should match
@@ -185,13 +185,13 @@ bash Scripts/bump_build_number.sh
 For a release tag after the tree is clean:
 
 ```bash
-bash Scripts/tag_release.sh 0.2.0 --push
+bash Scripts/tag_release.sh 0.3.0 --push
 ```
 
 For a TestFlight beta tag:
 
 ```bash
-bash Scripts/tag_release.sh 0.2.0-beta.1 --push
+bash Scripts/tag_release.sh 0.3.0-beta.1 --push
 ```
 
 ## App Store Connect Metadata Checklist

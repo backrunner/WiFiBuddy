@@ -138,10 +138,10 @@ All scripts live under `Scripts/`.
 
 ```bash
 # Cut a beta and let CI validate it
-bash Scripts/tag_release.sh 0.2.0-beta.1 --push
+bash Scripts/tag_release.sh 0.3.0-beta.1 --push
 
 # Promote to a stable release
-bash Scripts/tag_release.sh 0.2.0 --push
+bash Scripts/tag_release.sh 0.3.0 --push
 ```
 
 The CI workflow treats tags as validation checkpoints only. GitHub no longer
@@ -151,7 +151,7 @@ publishes packaged DMGs from this repository.
 
 ## 🌐 Languages
 
-WiFiBuddy ships with ten localized catalogs out of the box:
+WiFiBuddy ships with 20 localized catalogs out of the box:
 
 | Code | Language |
 | :-- | :-- |
@@ -165,6 +165,16 @@ WiFiBuddy ships with ten localized catalogs out of the box:
 | `de` | Deutsch |
 | `it` | Italiano |
 | `pt-BR` | Português (Brasil) |
+| `ru` | Русский |
+| `uk` | Українська |
+| `nl` | Nederlands |
+| `pl` | Polski |
+| `tr` | Türkçe |
+| `vi` | Tiếng Việt |
+| `th` | ไทย |
+| `id` | Bahasa Indonesia |
+| `ms` | Bahasa Melayu |
+| `sv` | Svenska |
 
 Switch languages from **Settings → Language** — the change is scoped to
 WiFiBuddy only, no system-wide override. Restart the app to apply.

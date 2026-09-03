@@ -87,7 +87,7 @@
 "Refreshing Network Names" = "กำลังรีเฟรชชื่อเครือข่าย";
 "Location Access Needed" = "จำเป็นต้องใช้การเข้าถึงตำแหน่ง";
 "Location Services Off" = "บริการระบุตำแหน่งถูกปิด";
-"Allow Access" = "อนุญาตการเข้าถึง";
+"Continue" = "ดำเนินการต่อ";
 "Open Settings" = "เปิดการตั้งค่า";
 "Refreshing…" = "กำลังรีเฟรช…";
 "Applying the new permission to the current scan." = "กำลังใช้การอนุญาตใหม่กับการสแกนปัจจุบัน";
