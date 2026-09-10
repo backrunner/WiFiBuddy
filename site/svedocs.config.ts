@@ -5,7 +5,7 @@ export default defineConfig({
     name: 'WiFiBuddy',
     title: 'WiFiBuddy',
     description: 'A native Wi-Fi analyzer for macOS.',
-    url: 'https://wifibuddy.alkinum.io'
+    url: 'https://wifibuddy.alkinum.com'
   },
   content: {
     root: 'content',

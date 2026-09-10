@@ -27,10 +27,10 @@
 <svelte:head>
   <title>WiFiBuddy · Wi-Fi clarity for macOS</title>
   <meta name="description" content="See nearby access points, read channel congestion, inspect signal quality, and choose a cleaner Wi-Fi channel with a native macOS analyzer." />
-  <link rel="canonical" href="https://wifibuddy.alkinum.io/" />
+  <link rel="canonical" href="https://wifibuddy.alkinum.com/" />
   <meta property="og:title" content="WiFiBuddy" />
   <meta property="og:description" content="Understand the air around your Mac." />
-  <meta property="og:url" content="https://wifibuddy.alkinum.io/" />
+  <meta property="og:url" content="https://wifibuddy.alkinum.com/" />
 </svelte:head>
 
 <SiteHeader {pages} />

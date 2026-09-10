@@ -10,7 +10,8 @@
     "build": "vite build",
     "build:static": "WIFIBUDDY_SITE_BUILD_MODE=static vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "check": "svelte-kit sync && tsc -p tsconfig.json --noEmit"
+    "check": "svelte-kit sync && tsc -p tsconfig.json --noEmit",
+    "test": "node --test tests/*.test.ts"
   },
   "dependencies": {
     "@sveltejs/adapter-cloudflare": "7.2.9",

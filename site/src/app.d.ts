@@ -42,4 +42,8 @@ declare module 'virtual:svedocs/theme-components' {
   export default components;
 }
 
-declare namespace App {}
+declare namespace App {
+  interface Platform {
+    env: import('./lib/server/support-intake').SupportEnv;
+  }
+}

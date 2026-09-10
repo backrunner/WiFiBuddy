@@ -1,4 +1,4 @@
-export const siteUrl = 'https://wifibuddy.alkinum.io';
+export const siteUrl = 'https://wifibuddy.alkinum.com';
 
 export const primaryNavigation = [
   { label: 'Overview', href: '/#overview' },

@@ -5,7 +5,7 @@ description: How WiFiBuddy processes Wi-Fi scans, permissions, preferences, and 
 
 **Effective date: June 27, 2026**
 
-WiFiBuddy does not collect, store, transmit, sell, or share personal data.
+The WiFiBuddy app processes Wi-Fi scans on your device and does not send them to us. Information you choose to submit through our website or email support is handled as described below.
 
 ## Wi-Fi scan data
 
@@ -29,7 +29,9 @@ WiFiBuddy stores preferences such as scan interval, appearance, language, select
 
 ## Support
 
-If you email support, we receive the address, message, and attachments you choose to send. We use that information only to answer the request and diagnose the reported issue.
+If you use the support form, we receive your email address, request type, subject, message, and any app or device details you choose to include. Requests are stored in our OnFire support system to answer your request and diagnose the reported issue. No account is required. If you email support, we also receive any attachments you choose to send.
+
+The support page uses Cloudflare Turnstile to prevent automated submissions. Cloudflare processes technical browser and network information for this security check under its [privacy policy](https://www.cloudflare.com/privacypolicy/). We also limit submission attempts by IP address. The form does not automatically collect Wi-Fi scan results or network identifiers.
 
 Public GitHub issues are handled by GitHub and may be visible to other people. Do not include private network identifiers in a public report.
 

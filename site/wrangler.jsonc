@@ -2,13 +2,37 @@
   "name": "wifibuddy-docs",
   "compatibility_date": "2026-08-24",
   "assets": {
-    "directory": "./build",
-    "html_handling": "auto-trailing-slash"
+    "directory": ".svelte-kit/cloudflare",
+    "binding": "ASSETS"
   },
   "routes": [
     {
       "pattern": "wifibuddy.alkinum.io",
       "custom_domain": true
+    },
+    {
+      "pattern": "wifibuddy.alkinum.com",
+      "custom_domain": true
     }
-  ]
+  ],
+  "main": ".svelte-kit/cloudflare/_worker.js",
+  "ratelimits": [
+    {
+      "name": "SUPPORT_RATE_LIMIT",
+      "namespace_id": "24090801",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    }
+  ],
+  "vars": {
+    "ONFIRE_PRODUCT_ID": "3bd05c9f-2a6d-4d08-bc14-36a4e68b3370",
+    "ONFIRE_TICKET_TYPES": "{\"bug\": \"51cebd1e-f563-4fc0-850e-ed48a0d497b7\", \"help\": \"1c13056b-f74b-4c81-b7cc-03039ea481c5\", \"feature\": \"7d2af7bb-a046-4280-9485-7e173f86dd0b\", \"privacy\": \"6a035023-d2f3-449e-8379-d83ffcaa2700\"}"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": false,
+  "preview_urls": false
 }
